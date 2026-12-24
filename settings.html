@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ตั้งค่าบัญชี | Graphic Studio</title>
+  <meta name="description" content="ตั้งค่าบัญชี เปลี่ยนชื่อบัญชี และเปลี่ยนรหัสผ่าน">
+  <meta name="theme-color" content="#6c4cf1">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- ใช้โหมดสว่าง/มืดที่เคยเลือกไว้ทันที (กันหน้ากระพริบ) -->
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('gs-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- หน้าโหลด -->
+<div class="loader" id="loader"><div class="loader-inner"><div class="loader-logo">G</div><div class="loader-dots"><span></span><span></span><span></span></div><p class="loader-text">กำลังโหลด Graphic Studio...</p></div></div>
+
+<main class="container">
+  <div class="page-title"><h1>⚙️ ตั้งค่าบัญชี</h1></div>
+  <div id="bannedNotice"></div>
+  <div class="settings-layout">
+    <nav class="card side-nav" aria-label="หัวข้อการตั้งค่า">
+      <a href="#username">🪪 ชื่อบัญชี</a>
+      <a href="#password">🔑 รหัสผ่าน</a>
+      <a href="#display">🌗 การแสดงผล</a>
+      <a href="#sessions">📱 อุปกรณ์ที่ล็อกอิน</a>
+      <a href="#danger">⚠️ ลบบัญชี</a>
+    </nav>
+
+    <div>
+      <section class="card settings-section" id="username">
+        <h2>🪪 เปลี่ยนชื่อบัญชี</h2>
+        <p class="muted">ชื่อบัญชีใช้สำหรับล็อกอิน และแสดงเป็น @ชื่อบัญชี ในโปรไฟล์ ต้องใส่รหัสผ่านเพื่อยืนยันตัวตนก่อนเปลี่ยน</p>
+        <p>ชื่อบัญชีปัจจุบัน: <b id="currentUsername"></b></p>
+        <form class="form" id="usernameForm" novalidate>
+          <label>ชื่อบัญชีใหม่
+            <input id="newUsername" maxlength="20" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+            <span class="hint">3-20 ตัว ใช้ภาษาไทย อังกฤษ ตัวเลข และ _ ได้ ห้ามซ้ำกับคนอื่น</span>
+            <span class="field-msg" id="newUsernameMsg"></span>
+          </label>
+          <label>รหัสผ่านปัจจุบัน
+            <span class="pw-wrap"><input id="usernamePassword" type="password" autocomplete="current-password" required></span>
+          </label>
+          <div class="form-actions"><button class="btn btn-primary" id="usernameBtn">เปลี่ยนชื่อบัญชี</button></div>
+        </form>
+      </section>
+
+      <section class="card settings-section" id="password">
+        <h2>🔑 เปลี่ยนรหัสผ่าน</h2>
+        <p class="muted">ต้องใส่รหัสผ่านเดิมให้ถูกก่อน จึงจะตั้งรหัสผ่านใหม่ได้</p>
+        <form class="form" id="passwordForm" novalidate>
+          <label>รหัสผ่านเดิม
+            <span class="pw-wrap"><input id="oldPassword" type="password" autocomplete="current-password" required></span>
+          </label>
+          <div class="row-2">
+            <label>รหัสผ่านใหม่
+              <span class="pw-wrap"><input id="newPassword" type="password" autocomplete="new-password" required></span>
+              <span class="strength"><i id="strengthBar"></i></span>
+            </label>
+            <label>ยืนยันรหัสผ่านใหม่
+              <span class="pw-wrap"><input id="newPassword2" type="password" autocomplete="new-password" required></span>
+            </label>
+          </div>
+          <div class="form-actions"><button class="btn btn-primary" id="passwordBtn">เปลี่ยนรหัสผ่าน</button></div>
+        </form>
+      </section>
+
+      <section class="card settings-section" id="display">
+        <h2>🌗 การแสดงผล</h2>
+        <p class="muted">เลือกโหมดสีของเว็บ (บันทึกไว้ในเครื่องนี้)</p>
+        <div class="segmented" id="themeSwitch">
+          <button type="button" data-theme="light">☀️ สว่าง</button>
+          <button type="button" data-theme="dark">🌙 มืด</button>
+        </div>
+      </section>
+
+      <section class="card settings-section" id="sessions">
+        <h2>📱 อุปกรณ์ที่ล็อกอิน</h2>
+        <p class="muted">ถ้าเคยล็อกอินที่เครื่องอื่น เช่น คอมที่โรงเรียน แล้วลืมออกจากระบบ กดปุ่มนี้เพื่อออกจากระบบทุกเครื่องพร้อมกัน</p>
+        <button class="btn" id="signOutAllBtn">ออกจากระบบทุกอุปกรณ์</button>
+      </section>
+
+      <section class="card settings-section danger-zone" id="danger">
+        <h2>⚠️ ลบบัญชี</h2>
+        <p>ผลงาน ความคิดเห็น ยอดถูกใจ และรูปทั้งหมดของคุณจะถูกลบถาวร <b>กู้คืนไม่ได้</b></p>
+        <form class="form" id="deleteForm" novalidate>
+          <label><span>พิมพ์คำว่า <b>ลบบัญชี</b> เพื่อยืนยัน</span>
+            <input id="deleteConfirm" autocomplete="off">
+          </label>
+          <label>รหัสผ่านปัจจุบัน
+            <span class="pw-wrap"><input id="deletePassword" type="password" autocomplete="current-password"></span>
+          </label>
+          <div class="form-actions"><button class="btn btn-danger-solid" id="deleteBtn">ลบบัญชีของฉันถาวร</button></div>
+        </form>
+      </section>
+    </div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/settings.js"></script>
+</body>
+</html>

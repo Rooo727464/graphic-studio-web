@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>โพสต์ผลงาน | Graphic Studio</title>
+  <meta name="description" content="โพสต์ผลงานศิลปะพร้อมเล่าแนวคิด การใช้สี และลายเส้น">
+  <meta name="theme-color" content="#6c4cf1">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- ใช้โหมดสว่าง/มืดที่เคยเลือกไว้ทันที (กันหน้ากระพริบ) -->
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('gs-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- หน้าโหลด -->
+<div class="loader" id="loader"><div class="loader-inner"><div class="loader-logo">G</div><div class="loader-dots"><span></span><span></span><span></span></div><p class="loader-text">กำลังโหลด Graphic Studio...</p></div></div>
+
+<main class="container form-page">
+  <div class="page-title">
+    <h1 id="formTitle">โพสต์ผลงานใหม่</h1>
+    <a href="guide.html#storytelling" class="btn btn-sm btn-ghost">💡 วิธีเล่าผลงาน</a>
+  </div>
+  <div id="bannedNotice"></div>
+
+  <form class="card form" id="postForm" novalidate>
+    <!-- รูปผลงาน -->
+    <div class="field" id="imageField">
+      <span>รูปผลงาน <span class="muted small">(จำเป็น)</span></span>
+      <label class="dropzone" id="dropzone">
+        <input type="file" id="imageInput" accept="image/jpeg,image/png,image/webp">
+        <span class="dz-ico">🖼️</span>
+        <b>คลิกเพื่อเลือกรูป</b> หรือลากรูปมาวางตรงนี้
+        <span class="hint" style="display:block">JPG, PNG, WEBP · ระบบจะย่อรูปให้อัตโนมัติ</span>
+      </label>
+      <div class="dz-preview hidden" id="preview">
+        <img id="previewImg" alt="ตัวอย่างรูปผลงาน">
+        <button type="button" class="btn btn-sm dz-change" id="changeImage">เปลี่ยนรูป</button>
+      </div>
+      <span class="dz-info" id="imageInfo"></span>
+    </div>
+
+    <div class="palette-box hidden" id="paletteBox">
+      <div class="palette-title"><span>🎨 จานสีจากภาพของคุณ (ระบบดึงให้อัตโนมัติ)</span>
+        <button type="button" class="link-btn" id="usePalette">+ ใส่ลงในช่อง "การใช้สี"</button></div>
+      <div class="palette" id="palette" data-no-copy></div>
+    </div>
+
+    <div class="row-2">
+      <label><span>ชื่อผลงาน <span class="hint">(จำเป็น)</span></span>
+        <input id="title" maxlength="120" required placeholder="เช่น เมืองหลังฝน">
+      </label>
+      <label>หมวดหมู่
+        <select id="category"></select>
+      </label>
+    </div>
+
+    <label>💭 แนวคิด <span class="hint">(จำเป็น) งานนี้เกี่ยวกับอะไร ได้แรงบันดาลใจจากไหน อยากให้คนดูรู้สึกอย่างไร</span>
+      <textarea id="concept" rows="4" maxlength="3000" required></textarea>
+      <span class="counter" data-for="concept"></span>
+    </label>
+
+    <fieldset class="group">
+      <legend>เล่ารายละเอียดเพิ่ม (ไม่บังคับ แต่ช่วยให้งานน่าสนใจขึ้นมาก)</legend>
+      <label>🎨 การใช้สี <span class="hint">ใช้โทนสีอะไร เพราะอะไร เช่น สีคู่ตรงข้าม โทนเย็น <a href="guide.html#color" target="_blank">ทบทวนทฤษฎีสี</a></span>
+        <textarea id="colors" rows="3" maxlength="2000"></textarea>
+        <span class="counter" data-for="colors"></span>
+      </label>
+      <label>✒️ รูปแบบของเส้น <span class="hint">ใช้เส้นแบบไหน ให้ความรู้สึกอย่างไร <a href="guide.html#lines" target="_blank">ทบทวนเรื่องเส้น</a></span>
+        <textarea id="lines" rows="3" maxlength="2000"></textarea>
+        <span class="counter" data-for="lines"></span>
+      </label>
+      <label>🛠️ เทคนิค / โปรแกรม <span class="hint">วาดด้วยอะไร ใช้เวลานานเท่าไร</span>
+        <textarea id="technique" rows="2" maxlength="1000"></textarea>
+        <span class="counter" data-for="technique"></span>
+      </label>
+      <label>📝 รายละเอียดอื่น ๆ <span class="hint">ปัญหาที่เจอ สิ่งที่ได้เรียนรู้ จุดที่อยากให้ช่วยติชม</span>
+        <textarea id="other" rows="3" maxlength="2000"></textarea>
+        <span class="counter" data-for="other"></span>
+      </label>
+    </fieldset>
+
+    <div class="draft-note">
+      <span class="muted small" id="draftStatus"></span>
+      <div class="form-actions">
+        <a href="index.html" class="btn" id="cancelBtn">ยกเลิก</a>
+        <button class="btn btn-primary" id="submitBtn">โพสต์ผลงาน</button>
+      </div>
+    </div>
+  </form>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/post-form.js"></script>
+</body>
+</html>

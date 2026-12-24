@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แนะนำการออกแบบสำหรับมือใหม่ | Graphic Studio</title>
+  <meta name="description" content="พื้นฐานศิลปะและการออกแบบ 8 หัวข้อ: องค์ประกอบศิลป์ เส้น ทฤษฎีสี หลักการออกแบบ การจัดองค์ประกอบภาพ ตัวอักษร เครื่องมือ และการเล่าผลงาน">
+  <meta name="theme-color" content="#6c4cf1">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- ใช้โหมดสว่าง/มืดที่เคยเลือกไว้ทันที (กันหน้ากระพริบ) -->
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('gs-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@100;300;400;500;600;700;800;900&family=Noto+Serif+Thai:wght@500&family=Charm:wght@700&family=Chonburi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- หน้าโหลด -->
+<div class="loader" id="loader"><div class="loader-inner"><div class="loader-logo">G</div><div class="loader-dots"><span></span><span></span><span></span></div><p class="loader-text">กำลังโหลด Graphic Studio...</p></div></div>
+
+<main class="container">
+  <section class="guide-hero fade-up">
+    <h1>แนะนำการออกแบบสำหรับมือใหม่</h1>
+    <p>รวมพื้นฐานศิลปะและการออกแบบ 8 หัวข้อ กดที่หัวข้อย่อยเพื่อเปิดอ่าน และกดอีกครั้งเพื่อปิด</p>
+    <div class="guide-tools">
+      <button type="button" class="btn btn-sm" id="openAll">📖 เปิดทั้งหมด</button>
+      <button type="button" class="btn btn-sm" id="closeAll">📕 ปิดทั้งหมด</button>
+    </div>
+    <div class="guide-search"><input type="search" id="guideSearch" placeholder="ค้นหาในบทเรียน เช่น สีคู่ตรงข้าม, กฎสามส่วน" aria-label="ค้นหาในบทเรียน" maxlength="40"></div>
+    <p class="small muted hidden" id="searchInfo" style="margin:10px 0 0"></p>
+  </section>
+
+  <div class="guide-layout">
+    <aside class="card toc" aria-label="สารบัญ">
+      <h3>สารบัญ</h3>
+      <nav class="toc-list" id="toc">
+        <a href="#elements"><span>1</span>องค์ประกอบศิลป์</a>
+        <a href="#lines"><span>2</span>เส้น</a>
+        <a href="#color"><span>3</span>ทฤษฎีสี</a>
+        <a href="#principles"><span>4</span>หลักการออกแบบ</a>
+        <a href="#composition"><span>5</span>การจัดองค์ประกอบภาพ</a>
+        <a href="#typography"><span>6</span>ตัวอักษร</a>
+        <a href="#tools"><span>7</span>เครื่องมือสำหรับมือใหม่</a>
+        <a href="#storytelling"><span>8</span>เล่าผลงานของตัวเองยังไง</a>
+      </nav>
+    </aside>
+
+    <div class="guide-content" id="guideContent">
+    <!-- ============ 1) องค์ประกอบศิลป์ ============ -->
+    <section class="guide-section" id="elements">
+      <header class="section-head">
+        <span class="section-num">1</span>
+        <div>
+          <h2>องค์ประกอบศิลป์ <small>Elements of Art</small></h2>
+          <p class="lead">องค์ประกอบศิลป์คือ "วัตถุดิบ" ของงานศิลปะทุกชิ้น มีทั้งหมด 8 อย่าง เมื่อเข้าใจแต่ละอย่างแล้ว จะดูงานออกและสร้างงานของตัวเองได้ง่ายขึ้นมาก</p>
+        </div>
+      </header>
+
+      <div class="acc-list">
+        <details class="acc" id="el-point">
+          <summary><span class="acc-title">1. จุด <em>Point</em></span><span class="acc-hint">พื้นฐานที่เล็กที่สุด</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 320 90" aria-hidden="true">
+                <circle cx="30" cy="45" r="14" class="f1"/><circle cx="70" cy="45" r="8" class="f1"/><circle cx="98" cy="45" r="4" class="f1"/>
+                <g class="f2"><circle cx="140" cy="45" r="3"/><circle cx="152" cy="45" r="3"/><circle cx="164" cy="45" r="3"/><circle cx="176" cy="45" r="3"/><circle cx="188" cy="45" r="3"/><circle cx="200" cy="45" r="3"/></g>
+                <g class="f3"><circle cx="240" cy="30" r="2.5"/><circle cx="250" cy="40" r="2.5"/><circle cx="246" cy="55" r="2.5"/><circle cx="258" cy="50" r="2.5"/><circle cx="262" cy="34" r="2.5"/><circle cx="270" cy="58" r="2.5"/><circle cx="276" cy="44" r="2.5"/><circle cx="286" cy="30" r="2.5"/><circle cx="292" cy="52" r="2.5"/><circle cx="300" cy="40" r="2.5"/></g>
+              </svg>
+              <p class="demo-cap">จุดต่างขนาด · จุดเรียงกันจนเป็นเส้น · จุดหนาแน่นจนเกิดน้ำหนัก</p>
+            </div>
+            <p>จุดคือองค์ประกอบที่เล็กที่สุดของงานศิลปะ เกิดจากการกำหนดตำแหน่งลงบนพื้นที่ แม้จุดเดียวจะเล็ก แต่เมื่อนำมาเรียงหรือรวมกลุ่มกัน ก็สร้างเป็นรูปร่าง ลวดลาย น้ำหนัก และภาพต่าง ๆ ได้</p>
+            <h4>ลักษณะและคุณสมบัติ</h4>
+            <ul>
+              <li>มีได้หลายขนาด ทั้งเล็ก ใหญ่ และแตกต่างกัน</li>
+              <li>จุดที่รวมกลุ่มกันทำให้เกิดเส้นและรูปร่าง</li>
+              <li>การจัดเรียงจุดสร้างจังหวะและความเคลื่อนไหวได้</li>
+              <li>จุดที่หนาแน่นต่างกันทำให้เกิดน้ำหนักอ่อน-แก่</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ช่วยสร้างจุดสนใจ ใช้ตกแต่งภาพ สร้างพื้นผิว และสื่อความรู้สึกได้หลากหลาย</p>
+          </div>
+        </details>
+
+        <details class="acc" id="el-line">
+          <summary><span class="acc-title">2. เส้น <em>Line</em></span><span class="acc-hint">จุดที่เคลื่อนที่ต่อเนื่อง</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 320 90" aria-hidden="true" class="s1">
+                <line x1="10" y1="45" x2="60" y2="45"/><line x1="85" y1="20" x2="85" y2="70"/><line x1="110" y1="70" x2="150" y2="20"/>
+                <path d="M170 65 Q195 10 220 65"/><path d="M235 60 l10 -30 l10 30 l10 -30 l10 30"/>
+                <path d="M300 45 m0 0 a4 4 0 1 1 -8 0 a8 8 0 1 1 16 0 a12 12 0 1 1 -24 0"/>
+              </svg>
+              <p class="demo-cap">แนวนอน · แนวตั้ง · เฉียง · โค้ง · หยัก · ก้นหอย</p>
+            </div>
+            <p>เส้นเกิดจากจุดที่เคลื่อนที่ต่อเนื่องกัน หรือจากร่องรอยของการลากผ่านพื้นที่ ใช้กำหนดขอบเขต รูปร่าง ทิศทาง และโครงสร้างของงาน</p>
+            <h4>ประเภทของเส้น (แบบย่อ)</h4>
+            <ul>
+              <li><b>แนวนอน</b> สงบ ราบเรียบ มั่นคง</li>
+              <li><b>แนวตั้ง</b> แข็งแรง สูงสง่า มีพลัง</li>
+              <li><b>เฉียง</b> เคลื่อนไหว รวดเร็ว ไม่หยุดนิ่ง</li>
+              <li><b>โค้ง</b> อ่อนโยน นุ่มนวล เป็นธรรมชาติ</li>
+              <li><b>หยัก</b> ตื่นเต้น รุนแรง มีพลัง</li>
+              <li><b>ก้นหอย</b> หมุนวน ต่อเนื่อง</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ช่วยกำหนดรูปทรง แบ่งพื้นที่ นำสายตา และถ่ายทอดอารมณ์ของผลงาน</p>
+            <p class="more"><a href="#lines">อ่านเรื่องเส้นแบบละเอียดในหัวข้อที่ 2 →</a></p>
+          </div>
+        </details>
+
+        <details class="acc" id="el-shape">
+          <summary><span class="acc-title">3. รูปร่าง <em>Shape</em></span><span class="acc-hint">แบน 2 มิติ</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 320 90" aria-hidden="true">
+                <circle cx="40" cy="45" r="28" class="f1"/><rect x="90" y="17" width="56" height="56" rx="4" class="f2"/>
+                <polygon points="200,15 232,73 168,73" class="f3"/>
+                <path d="M262 30 C275 5 312 18 300 42 C315 62 285 82 268 66 C245 78 238 46 262 30 Z" class="f4"/>
+              </svg>
+              <p class="demo-cap">รูปร่างเรขาคณิต 3 แบบ และรูปร่างอิสระ</p>
+            </div>
+            <p>รูปร่างคือพื้นที่ที่มีขอบเขตแบบ 2 มิติ มีแค่ความกว้างและความยาว ไม่มีความลึกจริง เกิดได้จากเส้น สี หรือพื้นที่ที่มีขอบชัดเจน</p>
+            <h4>ประเภทของรูปร่าง</h4>
+            <ul>
+              <li><b>รูปร่างเรขาคณิต</b> เช่น วงกลม สี่เหลี่ยม สามเหลี่ยม วงรี</li>
+              <li><b>รูปร่างอิสระ</b> ไม่มีแบบแน่นอน เช่น ใบไม้ ก้อนเมฆ</li>
+              <li><b>รูปร่างจากธรรมชาติ</b> พบได้จากสิ่งมีชีวิตและสิ่งแวดล้อมรอบตัว</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> สร้างความแตกต่างและความน่าสนใจ และเป็นพื้นฐานของการออกแบบสัญลักษณ์ โลโก้ ภาพประกอบ และงานกราฟิก</p>
+          </div>
+        </details>
+
+        <details class="acc" id="el-form">
+          <summary><span class="acc-title">4. รูปทรง <em>Form</em></span><span class="acc-hint">มีความลึก 3 มิติ</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 320 90" aria-hidden="true">
+                <defs>
+                  <radialGradient id="gSphere" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#a78bfa"/><stop offset="1" stop-color="#4c1d95"/></radialGradient>
+                </defs>
+                <circle cx="60" cy="45" r="32" fill="url(#gSphere)"/>
+                <polygon points="140,30 175,18 210,30 175,42" fill="#c4b5fd"/><polygon points="140,30 175,42 175,80 140,68" fill="#7c3aed"/><polygon points="175,42 210,30 210,68 175,80" fill="#5b21b6"/>
+                <ellipse cx="270" cy="22" rx="24" ry="8" fill="#fdba74"/><path d="M246 22 v46 a24 8 0 0 0 48 0 v-46 a24 8 0 0 1 -48 0z" fill="#f97316"/>
+              </svg>
+              <p class="demo-cap">ทรงกลม · ลูกบาศก์ · ทรงกระบอก (แสงเงาทำให้ดูมีปริมาตร)</p>
+            </div>
+            <p>รูปทรงคือวัตถุที่มี 3 มิติ คือ กว้าง ยาว และลึก จึงมองเห็นปริมาตรและความหนาได้ อาจเกิดเองตามธรรมชาติหรือมนุษย์สร้างขึ้น</p>
+            <h4>ประเภทของรูปทรง</h4>
+            <ul>
+              <li><b>รูปทรงเรขาคณิต</b> เช่น ลูกบาศก์ ทรงกลม ทรงกระบอก กรวย</li>
+              <li><b>รูปทรงอิสระ</b> เช่น ก้อนหิน ก้อนเมฆ งานประติมากรรม</li>
+              <li><b>รูปทรงธรรมชาติ</b> เช่น ร่างกายคน สัตว์ และพืช</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานดูสมจริง มีความลึกและมิติ ใช้มากในงานประติมากรรม การวาดภาพสามมิติ และการออกแบบผลิตภัณฑ์</p>
+            <p class="tip">💡 จำง่าย ๆ : <b>รูปร่าง</b> = แบน (2 มิติ) ส่วน <b>รูปทรง</b> = มีความหนา (3 มิติ)</p>
+          </div>
+        </details>
+
+        <details class="acc" id="el-color">
+          <summary><span class="acc-title">5. สี <em>Color</em></span><span class="acc-hint">สื่ออารมณ์ได้ทันที</span></summary>
+          <div class="acc-body">
+            <div class="swatches">
+              <div class="swatch"><div style="background:#e53935"></div>แดง</div>
+              <div class="swatch"><div style="background:#fdd835"></div>เหลือง</div>
+              <div class="swatch"><div style="background:#1e40af"></div>น้ำเงิน</div>
+              <div class="swatch"><div style="background:#fb8c00"></div>ส้ม</div>
+              <div class="swatch"><div style="background:#43a047"></div>เขียว</div>
+              <div class="swatch"><div style="background:#7b1fa2"></div>ม่วง</div>
+            </div>
+            <p>สีเกิดจากแสงที่สะท้อนเข้าสู่สายตา ทำให้เรามองเห็นความแตกต่างของสีได้ สีมีผลต่ออารมณ์และความรู้สึกของผู้ชม จึงใช้สร้างจุดเด่นและสื่อความหมายในงานได้ดี</p>
+            <h4>ประเภทของสี</h4>
+            <ul>
+              <li><b>สีขั้นที่ 1</b> แดง เหลือง น้ำเงิน</li>
+              <li><b>สีขั้นที่ 2</b> ส้ม เขียว ม่วง เกิดจากการผสมสีขั้นที่ 1</li>
+              <li><b>สีขั้นที่ 3</b> เกิดจากการผสมสีขั้นที่ 1 กับสีขั้นที่ 2 ที่อยู่ติดกัน</li>
+            </ul>
+            <h4>แบ่งตามความรู้สึก</h4>
+            <ul>
+              <li><b>สีโทนร้อน</b> แดง ส้ม เหลือง ให้ความรู้สึกอบอุ่น ตื่นเต้น มีพลัง</li>
+              <li><b>สีโทนเย็น</b> น้ำเงิน เขียว ม่วง ให้ความรู้สึกสงบ ผ่อนคลาย เย็นสบาย</li>
+              <li><b>สีคู่ตรงข้าม</b> เช่น แดง-เขียว น้ำเงิน-ส้ม ช่วยให้เกิดความโดดเด่นและความแตกต่าง</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> สื่ออารมณ์ สร้างจุดเด่น กำหนดบรรยากาศ และทำให้งานมีเอกลักษณ์</p>
+            <p class="more"><a href="#color">อ่านทฤษฎีสีแบบละเอียดในหัวข้อที่ 3 →</a></p>
+          </div>
+        </details>
+
+        <details class="acc" id="el-value">
+          <summary><span class="acc-title">6. น้ำหนัก <em>Value</em></span><span class="acc-hint">ความอ่อน-แก่ แสงเงา</span></summary>
+          <div class="acc-body">
+            <div class="value-scale" aria-hidden="true"><span style="background:#f5f5f5"></span><span style="background:#cfcfcf"></span><span style="background:#9e9e9e"></span><span style="background:#616161"></span><span style="background:#2b2b2b"></span></div>
+            <p class="demo-cap">ไล่น้ำหนักจากสว่างที่สุดไปมืดที่สุด</p>
+            <p>น้ำหนักคือความอ่อน-แก่ของสีหรือแสงเงาในภาพ ตั้งแต่สว่างที่สุดไปจนถึงมืดที่สุด สร้างได้จากการใช้สี การแรเงา และการควบคุมแสงเงา</p>
+            <h4>ระดับของน้ำหนัก</h4>
+            <ul>
+              <li><b>น้ำหนักอ่อน</b> ส่วนที่โดนแสงมาก สว่าง</li>
+              <li><b>น้ำหนักกลาง</b> อยู่ระหว่างส่วนสว่างกับส่วนมืด</li>
+              <li><b>น้ำหนักเข้ม</b> ส่วนที่โดนแสงน้อย มืด</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> สร้างมิติ ความลึก และความสมจริง ทำให้วัตถุดูมีปริมาตร และแยกส่วนหน้ากับส่วนหลังได้ชัด</p>
+          </div>
+        </details>
+
+        <details class="acc" id="el-texture">
+          <summary><span class="acc-title">7. พื้นผิว <em>Texture</em></span><span class="acc-hint">ผิวเรียบ ผิวหยาบ</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 320 90" aria-hidden="true">
+                <defs>
+                  <pattern id="pDots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.6" fill="#8b5cf6"/></pattern>
+                  <pattern id="pHatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#f97316" stroke-width="2"/></pattern>
+                  <pattern id="pWood" width="40" height="12" patternUnits="userSpaceOnUse"><path d="M0 6 Q10 2 20 6 T40 6" fill="none" stroke="#a16207" stroke-width="1.5"/></pattern>
+                </defs>
+                <rect x="10" y="12" width="88" height="66" rx="8" fill="#ede9fe"/>
+                <rect x="116" y="12" width="88" height="66" rx="8" fill="url(#pDots)" stroke="#ddd6fe"/>
+                <rect x="222" y="12" width="88" height="66" rx="8" fill="#fef3c7"/><rect x="222" y="12" width="88" height="66" rx="8" fill="url(#pWood)"/>
+              </svg>
+              <p class="demo-cap">เรียบ · ขรุขระ (ลวง) · ลายไม้ (ลวง)</p>
+            </div>
+            <p>พื้นผิวคือลักษณะภายนอกของวัตถุที่รับรู้ได้ด้วยการสัมผัสหรือการมองเห็น เช่น เรียบ หยาบ ขรุขระ มันวาว นุ่ม ช่วยเพิ่มรายละเอียดและความน่าสนใจให้งาน</p>
+            <h4>ประเภทของพื้นผิว</h4>
+            <ul>
+              <li><b>พื้นผิวจริง</b> จับต้องได้จริง เช่น ไม้ หิน ผ้า โลหะ</li>
+              <li><b>พื้นผิวลวง</b> สร้างขึ้นด้วยการวาดหรือการออกแบบ ดูเหมือนมีผิวจริง แต่จับแล้วยังเรียบ</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> เพิ่มความสมจริง สร้างความแตกต่าง และช่วยให้ผู้ชมจินตนาการถึงวัตถุในภาพได้ชัดขึ้น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="el-space">
+          <summary><span class="acc-title">8. พื้นที่ว่าง <em>Space</em></span><span class="acc-hint">ที่ว่างช่วยให้หายใจ</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 320 90" aria-hidden="true">
+                <rect x="40" y="8" width="100" height="74" rx="8" class="f-soft"/><circle cx="90" cy="45" r="20" class="f1"/>
+                <rect x="180" y="8" width="100" height="74" rx="8" class="f1"/><path d="M230 22 a10 10 0 1 1 -0.1 0 M214 74 q16 -38 32 0 z" class="f-bg"/>
+              </svg>
+              <p class="demo-cap">ซ้าย: วงกลม = พื้นที่บวก รอบ ๆ = พื้นที่ลบ · ขวา: ใช้พื้นที่ลบสร้างรูปคน</p>
+            </div>
+            <p>พื้นที่ว่างคือบริเวณรอบ ๆ ระหว่าง หรือภายในองค์ประกอบต่าง ๆ ไม่จำเป็นต้องเป็นสีขาวหรือว่างเปล่า อาจเป็นพื้นหลังที่ช่วยเชื่อมความสัมพันธ์ขององค์ประกอบในภาพก็ได้</p>
+            <h4>ประเภทของพื้นที่</h4>
+            <ul>
+              <li><b>พื้นที่บวก (Positive Space)</b> ส่วนที่มีวัตถุหรือองค์ประกอบหลักอยู่</li>
+              <li><b>พื้นที่ลบ (Negative Space)</b> ส่วนที่ว่างรอบ ๆ หรือระหว่างวัตถุหลัก</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานไม่อึดอัด วัตถุหลักเด่นขึ้น ภาพดูเป็นระเบียบ และผู้ชมมองเห็นรายละเอียดได้ง่าย</p>
+          </div>
+        </details>
+      </div>
+
+      <h3 class="table-title">สรุปองค์ประกอบศิลป์ทั้ง 8</h3>
+      <div class="table-wrap">
+        <table class="sum-table">
+          <thead><tr><th>องค์ประกอบ</th><th>คืออะไร</th><th>ช่วยอะไรในงาน</th></tr></thead>
+          <tbody>
+            <tr><td>จุด (Point)</td><td>หน่วยที่เล็กที่สุด</td><td>สร้างจุดสนใจ ลวดลาย และพื้นผิว</td></tr>
+            <tr><td>เส้น (Line)</td><td>จุดที่เคลื่อนที่ต่อเนื่อง</td><td>กำหนดขอบเขต นำสายตา สื่ออารมณ์</td></tr>
+            <tr><td>รูปร่าง (Shape)</td><td>พื้นที่ 2 มิติ</td><td>พื้นฐานของโลโก้ สัญลักษณ์ ภาพประกอบ</td></tr>
+            <tr><td>รูปทรง (Form)</td><td>วัตถุ 3 มิติ มีความลึก</td><td>ความสมจริงและปริมาตร</td></tr>
+            <tr><td>สี (Color)</td><td>แสงที่สะท้อนเข้าตา</td><td>สื่ออารมณ์ สร้างจุดเด่นและบรรยากาศ</td></tr>
+            <tr><td>น้ำหนัก (Value)</td><td>ความอ่อน-แก่ของแสงเงา</td><td>มิติ ความลึก แยกหน้า-หลัง</td></tr>
+            <tr><td>พื้นผิว (Texture)</td><td>ลักษณะผิวของวัตถุ</td><td>รายละเอียดและความสมจริง</td></tr>
+            <tr><td>พื้นที่ว่าง (Space)</td><td>บริเวณรอบและระหว่างวัตถุ</td><td>ความโปร่ง ความเป็นระเบียบ ขับวัตถุหลักให้เด่น</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ 2) เส้น ============ -->
+    <section class="guide-section" id="lines">
+      <header class="section-head">
+        <span class="section-num">2</span>
+        <div>
+          <h2>เส้น <small>Line</small></h2>
+          <p class="lead">เส้นเกิดจากจุดที่เคลื่อนที่ต่อเนื่อง หรือจากการลากขีดเขียนบนพื้นผิว เส้นต่างกันได้ทั้งทิศทาง ความหนา ความยาว และความโค้ง ใช้กำหนดขอบเขต สร้างรูปทรง แบ่งพื้นที่ สร้างลวดลาย และแสดงทิศทางการเคลื่อนไหวของภาพ</p>
+          <p>นอกจากนี้ เส้นยังบอกอารมณ์ของผู้สร้างงานได้ด้วย เช่น ความสงบ ความแข็งแรง ความอ่อนโยน หรือความตื่นเต้น</p>
+        </div>
+      </header>
+
+      <h3 class="sub-title">ประเภทของเส้น 8 แบบ</h3>
+      <div class="acc-list">
+        <details class="acc" id="line-horizontal">
+          <summary><span class="line-ico" aria-hidden="true"><svg viewBox="0 0 60 30"><line x1="6" y1="15" x2="54" y2="15"/></svg></span><span class="acc-title">1. เส้นแนวนอน <em>Horizontal Line</em></span><span class="acc-hint">สงบ มั่นคง</span></summary>
+          <div class="acc-body">
+            <p>เส้นที่ลากจากซ้ายไปขวา (หรือขวาไปซ้าย) ขนานกับพื้นดิน ดูราบเรียบ ไม่ขึ้นไม่ลง จึงให้ความรู้สึกมั่นคงและสงบนิ่ง</p>
+            <div class="two-col">
+              <div><h4>ความรู้สึกที่สื่อ</h4><ul><li>สงบ ผ่อนคลาย</li><li>มั่นคง ปลอดภัย</li><li>ราบเรียบ สมดุล</li><li>กว้างขวาง ต่อเนื่อง</li></ul></div>
+              <div><h4>การนำไปใช้</h4><p>ภาพทิวทัศน์ เส้นขอบฟ้า งานสถาปัตยกรรม และงานกราฟิกที่อยากสื่อความสงบและมั่นคง</p></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="line-vertical">
+          <summary><span class="line-ico" aria-hidden="true"><svg viewBox="0 0 60 30"><line x1="30" y1="3" x2="30" y2="27"/></svg></span><span class="acc-title">2. เส้นแนวตั้ง <em>Vertical Line</em></span><span class="acc-hint">แข็งแรง สง่างาม</span></summary>
+          <div class="acc-body">
+            <p>เส้นที่ตั้งฉากกับพื้นดิน มีทิศทางขึ้น-ลงชัดเจน ดูตั้งตรง จึงให้ความรู้สึกแข็งแรง มั่นคง และสง่างาม</p>
+            <div class="two-col">
+              <div><h4>ความรู้สึกที่สื่อ</h4><ul><li>แข็งแรง มั่นคง</li><li>สูงสง่า มีอำนาจ</li><li>เป็นระเบียบ จริงจัง</li><li>เติบโต ก้าวหน้า</li></ul></div>
+              <div><h4>การนำไปใช้</h4><p>อาคาร เสา โครงสร้าง งานตกแต่ง และงานกราฟิกที่อยากเน้นความแข็งแรงหรือความสูงของวัตถุ</p></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="line-diagonal">
+          <summary><span class="line-ico" aria-hidden="true"><svg viewBox="0 0 60 30"><line x1="12" y1="27" x2="48" y2="3"/></svg></span><span class="acc-title">3. เส้นเฉียง <em>Diagonal Line</em></span><span class="acc-hint">รวดเร็ว เคลื่อนไหว</span></summary>
+          <div class="acc-body">
+            <p>เส้นที่เอียงออกจากแนวนอนหรือแนวตั้ง จะเอียงไปทางไหนก็ได้ เพราะทิศทางต่างจากปกติ จึงดูเคลื่อนไหวและไม่หยุดนิ่ง</p>
+            <div class="two-col">
+              <div><h4>ความรู้สึกที่สื่อ</h4><ul><li>รวดเร็ว กระฉับกระเฉง</li><li>ตื่นเต้น ท้าทาย</li><li>ไม่สมดุล เคลื่อนไหว</li><li>มีพลัง รุนแรง</li></ul></div>
+              <div><h4>การนำไปใช้</h4><p>โปสเตอร์กีฬา ปกหนังสือ งานโฆษณา และงานที่อยากให้โดดเด่นและกระตุ้นความรู้สึกคนดู</p></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="line-curved">
+          <summary><span class="line-ico" aria-hidden="true"><svg viewBox="0 0 60 30"><path d="M6 25 Q30 -8 54 25"/></svg></span><span class="acc-title">4. เส้นโค้ง <em>Curved Line</em></span><span class="acc-hint">อ่อนโยน นุ่มนวล</span></summary>
+          <div class="acc-body">
+            <p>เส้นที่คดโค้งต่อเนื่อง ไม่ตรงตลอดแนว โค้งมากหรือน้อยก็ได้ คล้ายสิ่งต่าง ๆ ในธรรมชาติ จึงให้ความรู้สึกอ่อนโยนและนุ่มนวล</p>
+            <div class="two-col">
+              <div><h4>ความรู้สึกที่สื่อ</h4><ul><li>อ่อนโยน นุ่มนวล</li><li>อิสระ เป็นธรรมชาติ</li><li>พลิ้วไหว ต่อเนื่อง</li><li>สวยงาม มีชีวิตชีวา</li></ul></div>
+              <div><h4>การนำไปใช้</h4><p>ลวดลายตกแต่ง งานแฟชั่น ภาพประกอบธรรมชาติ โลโก้ และงานที่อยากให้ดูอ่อนหวานหรือเป็นมิตร</p></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="line-zigzag">
+          <summary><span class="line-ico" aria-hidden="true"><svg viewBox="0 0 60 30"><path d="M4 22 l9 -14 l9 14 l9 -14 l9 14 l9 -14"/></svg></span><span class="acc-title">5. เส้นหยัก <em>Zigzag Line</em></span><span class="acc-hint">ตื่นเต้น รุนแรง</span></summary>
+          <div class="acc-body">
+            <p>เส้นที่หักมุมสลับไปมาต่อเนื่อง ขึ้น-ลงหรือซ้าย-ขวาสลับกัน ดูไม่เรียบและเหมือนเคลื่อนไหวตลอดเวลา</p>
+            <div class="two-col">
+              <div><h4>ความรู้สึกที่สื่อ</h4><ul><li>ตื่นเต้น เร้าใจ</li><li>รวดเร็ว มีพลัง</li><li>รุนแรง ตึงเครียด</li><li>ไม่แน่นอน วุ่นวาย</li></ul></div>
+              <div><h4>การนำไปใช้</h4><p>ลวดลายกราฟิก ภาพการ์ตูน สัญลักษณ์เตือนภัย และงานที่อยากเน้นพลังหรือความตื่นเต้น</p></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="line-spiral">
+          <summary><span class="line-ico" aria-hidden="true"><svg viewBox="0 0 60 30"><path d="M30 15 a2 2 0 1 1 -4 0 a5 5 0 1 1 10 0 a8 8 0 1 1 -16 0 a11 11 0 1 1 22 0"/></svg></span><span class="acc-title">6. เส้นก้นหอย <em>Spiral Line</em></span><span class="acc-hint">หมุนวน ลึกลับ</span></summary>
+          <div class="acc-body">
+            <p>เส้นที่โค้งวนรอบจุดศูนย์กลาง ค่อย ๆ ขยายออกหรือหดเข้า เหมือนการหมุนวนไม่หยุด แสดงการเคลื่อนไหวและการเปลี่ยนทิศทาง</p>
+            <div class="two-col">
+              <div><h4>ความรู้สึกที่สื่อ</h4><ul><li>หมุนวน ต่อเนื่อง</li><li>ลึกลับ น่าค้นหา</li><li>เคลื่อนไหว มีพลัง</li><li>เติบโต เปลี่ยนแปลง</li></ul></div>
+              <div><h4>การนำไปใช้</h4><p>ลวดลายตกแต่ง ศิลปะนามธรรม ภาพประกอบ และงานที่อยากดึงสายตาเข้าสู่จุดศูนย์กลาง</p></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="line-dotted">
+          <summary><span class="line-ico" aria-hidden="true"><svg viewBox="0 0 60 30"><line x1="6" y1="15" x2="54" y2="15" stroke-dasharray="5 5"/></svg></span><span class="acc-title">7. เส้นประ <em>Dotted Line</em></span><span class="acc-hint">เบาบาง มีจังหวะ</span></summary>
+          <div class="acc-body">
+            <p>เส้นที่ประกอบด้วยจุดหรือขีดสั้น ๆ เว้นระยะเรียงกัน แม้ไม่ต่อเนื่อง แต่สายตาเรายังมองเห็นเป็นแนวเส้นเดียวกัน</p>
+            <div class="two-col">
+              <div><h4>ความรู้สึกที่สื่อ</h4><ul><li>เบาบาง ไม่ต่อเนื่อง</li><li>ละเอียดอ่อน</li><li>เป็นระเบียบ มีจังหวะ</li><li>เคลื่อนไหวเป็นช่วง ๆ</li></ul></div>
+              <div><h4>การนำไปใช้</h4><p>แผนผัง แผนที่ เส้นบอกแนวตัด งานอินโฟกราฟิก และลวดลายตกแต่ง</p></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="line-wavy">
+          <summary><span class="line-ico" aria-hidden="true"><svg viewBox="0 0 60 30"><path d="M4 15 q6.5 -10 13 0 t13 0 t13 0 t13 0"/></svg></span><span class="acc-title">8. เส้นคลื่น <em>Wavy Line</em></span><span class="acc-hint">พลิ้วไหว ผ่อนคลาย</span></summary>
+          <div class="acc-body">
+            <p>เส้นที่โค้งขึ้นลงต่อเนื่องเหมือนคลื่นน้ำ ต่างจากเส้นหยักตรงที่ไม่มีมุมแหลม จึงดูนุ่มนวลกว่า</p>
+            <div class="two-col">
+              <div><h4>ความรู้สึกที่สื่อ</h4><ul><li>พลิ้วไหว อ่อนโยน</li><li>ผ่อนคลาย เป็นธรรมชาติ</li><li>ต่อเนื่อง มีชีวิตชีวา</li><li>นุ่มนวล อิสระ</li></ul></div>
+              <div><h4>การนำไปใช้</h4><p>ลวดลายเกี่ยวกับธรรมชาติ น้ำ ทะเล งานตกแต่ง และงานที่อยากให้ดูผ่อนคลาย</p></div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <details class="acc acc-soft" id="line-traits">
+        <summary><span class="acc-title">ลักษณะของเส้นเพิ่มเติม</span><span class="acc-hint">หนา บาง ต่อเนื่อง ขาด ซ้อน</span></summary>
+        <div class="acc-body">
+          <div class="demo">
+            <svg viewBox="0 0 320 70" aria-hidden="true" class="s1">
+              <line x1="10" y1="35" x2="55" y2="35" style="stroke-width:9"/><line x1="75" y1="35" x2="120" y2="35" style="stroke-width:1.5"/>
+              <line x1="140" y1="35" x2="185" y2="35"/><path d="M205 35 h12 m8 0 h6 m10 0 h9" />
+              <g style="stroke-width:1.5"><line x1="262" y1="20" x2="310" y2="50"/><line x1="262" y1="28" x2="310" y2="58"/><line x1="262" y1="12" x2="310" y2="42"/><line x1="262" y1="50" x2="310" y2="20"/></g>
+            </svg>
+            <p class="demo-cap">หนา · บาง · ต่อเนื่อง · ขาด · ซ้อนกัน</p>
+          </div>
+          <p>นอกจากแบ่งตามทิศทางและรูปร่างแล้ว เส้นยังแบ่งตามลักษณะการใช้งานได้อีก</p>
+          <ul>
+            <li><b>เส้นหนา</b> หนักแน่น แข็งแรง โดดเด่น เหมาะกับการเน้นวัตถุหรือข้อความสำคัญ</li>
+            <li><b>เส้นบาง</b> ละเอียดอ่อน เบาสบาย ประณีต เหมาะกับงานที่ต้องการความเรียบง่าย</li>
+            <li><b>เส้นต่อเนื่อง</b> แสดงความเชื่อมโยง ความมั่นคง และความต่อเนื่องของเรื่องราว</li>
+            <li><b>เส้นขาด</b> แสดงความไม่สมบูรณ์ การหยุดชะงัก หรือการแบ่งแยก</li>
+            <li><b>เส้นซ้อนกัน</b> สร้างความหนาแน่น มิติ และความซับซ้อนให้งาน</li>
+          </ul>
+        </div>
+      </details>
+
+      <h3 class="table-title">สรุปความรู้สึกของเส้นแต่ละประเภท</h3>
+      <div class="table-wrap">
+        <table class="sum-table">
+          <thead><tr><th>ประเภทของเส้น</th><th>ความรู้สึกที่สื่อออกมา</th></tr></thead>
+          <tbody>
+            <tr><td>เส้นแนวนอน</td><td>สงบ มั่นคง</td></tr>
+            <tr><td>เส้นแนวตั้ง</td><td>แข็งแรง สง่างาม</td></tr>
+            <tr><td>เส้นเฉียง</td><td>รวดเร็ว เคลื่อนไหว</td></tr>
+            <tr><td>เส้นโค้ง</td><td>อ่อนโยน นุ่มนวล</td></tr>
+            <tr><td>เส้นหยัก</td><td>ตื่นเต้น รุนแรง</td></tr>
+            <tr><td>เส้นก้นหอย</td><td>หมุนวน ลึกลับ</td></tr>
+            <tr><td>เส้นประ</td><td>เบาบาง เป็นจังหวะ</td></tr>
+            <tr><td>เส้นคลื่น</td><td>พลิ้วไหว ผ่อนคลาย</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ 3) ทฤษฎีสี ============ -->
+    <section class="guide-section" id="color">
+      <header class="section-head">
+        <span class="section-num">3</span>
+        <div>
+          <h2>ทฤษฎีสี <small>Color Theory</small></h2>
+          <p class="lead">ทฤษฎีสีคือความรู้เรื่องสี ตั้งแต่สีเกิดขึ้นได้อย่างไร ผสมกันแล้วได้อะไร สีแต่ละสีสัมพันธ์กันแบบไหน และสีส่งผลต่อการมองเห็นและความรู้สึกของคนอย่างไร</p>
+          <p>สีช่วยให้งานสวย โดดเด่น สร้างบรรยากาศ และสื่อความหมายได้ ถ้าเข้าใจหลักพื้นฐาน เราจะเลือกสีมาผสมและจัดวางได้ลงตัว และสื่อสารกับผู้ชมได้ตรงใจขึ้น</p>
+        </div>
+      </header>
+
+      <div class="acc-list">
+        <details class="acc" id="color-nature">
+          <summary><span class="acc-title">1. การเกิดสี <em>The Nature of Color</em></span><span class="acc-hint">แสง + วัตถุ + ดวงตา</span></summary>
+          <div class="acc-body">
+            <p>เราเห็นสีได้เพราะแสง เมื่อแสงตกกระทบวัตถุ วัตถุจะดูดกลืนแสงบางช่วงและสะท้อนบางช่วงเข้าสู่ดวงตา แล้วสมองแปลผลออกมาเป็นสี เช่น วัตถุสีแดงสะท้อนแสงช่วงที่เรามองเห็นเป็นสีแดง และดูดกลืนแสงช่วงอื่นไว้</p>
+            <h4>สิ่งที่ทำให้เรารับรู้สี</h4>
+            <ul>
+              <li><b>แหล่งกำเนิดแสง</b> เช่น แสงอาทิตย์ หลอดไฟ</li>
+              <li><b>วัตถุ</b> แต่ละอย่างดูดกลืนและสะท้อนแสงต่างกัน</li>
+              <li><b>สายตา</b> รับแสงแล้วส่งสัญญาณไปที่สมอง</li>
+              <li><b>สภาพแวดล้อม</b> แสงรอบข้างทำให้สีเดียวกันดูต่างไปได้</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ช่วยให้เลือกใช้สีได้ถูก และเข้าใจว่าทำไมสีเดียวกันจึงดูต่างกันเมื่ออยู่ใต้แสงหรือสภาพแวดล้อมที่ต่างกัน</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-wheel">
+          <summary><span class="acc-title">2. วงล้อสี <em>Color Wheel</em></span><span class="acc-hint">แผนที่ของสี 12 สี</span></summary>
+          <div class="acc-body">
+            <div class="wheel-wrap">
+              <div class="ryb-wheel" aria-label="วงล้อสี RYB 12 สี"></div>
+              <ul class="wheel-legend">
+                <li><i style="background:#e53935"></i>แม่สี: แดง เหลือง น้ำเงิน</li>
+                <li><i style="background:#43a047"></i>สีขั้นที่ 2: ส้ม เขียว ม่วง</li>
+                <li><i style="background:#00897b"></i>สีขั้นที่ 3: อีก 6 สีที่อยู่ระหว่างกลาง</li>
+              </ul>
+            </div>
+            <p>วงล้อสีคือการเรียงสีเป็นวงกลมตามลำดับ ช่วยให้เห็นว่าสีไหนผสมกันแล้วได้อะไร และสีไหนเข้ากันได้ เป็นพื้นฐานสำคัญของการเรียนทฤษฎีสีและการออกแบบ งานศิลปะแบบดั้งเดิมนิยมใช้วงล้อสีระบบ <b>RYB</b> ซึ่งมีแดง เหลือง น้ำเงินเป็นแม่สี</p>
+            <h4>ประโยชน์ของวงล้อสี</h4>
+            <ul>
+              <li>เข้าใจความสัมพันธ์ของสี</li>
+              <li>เลือกสีที่เข้ากันได้อย่างเหมาะสม</li>
+              <li>สร้างความแตกต่างและความโดดเด่น</li>
+              <li>กำหนดโทนสีและบรรยากาศของงาน</li>
+              <li>วางแผนการใช้สีในงานศิลปะและงานกราฟิก</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc" id="color-primary">
+          <summary><span class="acc-title">3. แม่สี <em>Primary Colors</em></span><span class="acc-hint">แดง เหลือง น้ำเงิน</span></summary>
+          <div class="acc-body">
+            <p>แม่สีคือสีพื้นฐานที่ใช้ผสมเป็นสีอื่น ๆ ในงานจิตรกรรมแบบดั้งเดิมมี 3 สี</p>
+            <div class="color-rows">
+              <div class="color-row"><i style="background:#e53935"></i><div><b>สีแดง (Red)</b> ร้อนแรง มีพลัง ความรัก ความกล้าหาญ ตื่นเต้น ใช้สร้างจุดเด่นหรือดึงความสนใจ</div></div>
+              <div class="color-row"><i style="background:#fdd835"></i><div><b>สีเหลือง (Yellow)</b> สดใส ร่าเริง อบอุ่น มีชีวิตชีวา สื่อถึงความสุขและความคิดสร้างสรรค์</div></div>
+              <div class="color-row"><i style="background:#1e5bd8"></i><div><b>สีน้ำเงิน (Blue)</b> สงบ เยือกเย็น น่าเชื่อถือ มั่นคง สื่อถึงความเป็นมืออาชีพและความไว้วางใจ</div></div>
+            </div>
+            <p class="key"><b>ความสำคัญ</b> แม่สีคือจุดเริ่มต้นของการผสมสีในระบบ RYB ใช้ผสมเป็นสีขั้นที่ 2 และสีขั้นที่ 3 ต่อไปได้</p>
+            <div class="tip">
+              <b>📝 หมายเหตุ: แม่สีมีหลายระบบ</b>
+              <div class="systems">
+                <div><span class="sys-dots"><i style="background:#e53935"></i><i style="background:#fdd835"></i><i style="background:#1e5bd8"></i></span><b>RYB</b> สีวาด สีน้ำ สีโปสเตอร์</div>
+                <div><span class="sys-dots"><i style="background:#ff0000"></i><i style="background:#00c000"></i><i style="background:#0040ff"></i></span><b>RGB</b> แสง หน้าจอคอม มือถือ</div>
+                <div><span class="sys-dots"><i style="background:#00b7eb"></i><i style="background:#ff00a8"></i><i style="background:#ffe600"></i><i style="background:#111"></i></span><b>CMYK</b> หมึกพิมพ์</div>
+              </div>
+              งานที่ดูบนจอให้ใช้โหมด RGB ส่วนงานที่จะส่งโรงพิมพ์ให้ใช้โหมด CMYK
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="color-secondary">
+          <summary><span class="acc-title">4. สีขั้นที่ 2 <em>Secondary Colors</em></span><span class="acc-hint">แม่สี + แม่สี</span></summary>
+          <div class="acc-body">
+            <p>สีขั้นที่ 2 เกิดจากการผสมแม่สี 2 สีในปริมาณเท่า ๆ กัน ระบบ RYB มีทั้งหมด 3 สี</p>
+            <div class="color-rows">
+              <div class="color-row"><span class="mix"><i style="background:#e53935"></i>+<i style="background:#fdd835"></i>=</span><i style="background:#fb8c00"></i><div><b>สีส้ม (Orange)</b> แดง + เหลือง · อบอุ่น สดใส กระตือรือร้น มีพลัง</div></div>
+              <div class="color-row"><span class="mix"><i style="background:#fdd835"></i>+<i style="background:#1e5bd8"></i>=</span><i style="background:#43a047"></i><div><b>สีเขียว (Green)</b> เหลือง + น้ำเงิน · เป็นธรรมชาติ สดชื่น ผ่อนคลาย สมดุล</div></div>
+              <div class="color-row"><span class="mix"><i style="background:#e53935"></i>+<i style="background:#1e5bd8"></i>=</span><i style="background:#7b1fa2"></i><div><b>สีม่วง (Purple)</b> แดง + น้ำเงิน · ลึกลับ หรูหรา สง่างาม สร้างสรรค์</div></div>
+            </div>
+            <p class="key"><b>ความสำคัญ</b> เพิ่มทางเลือกของสี และนำไปผสมกับแม่สีเพื่อสร้างสีขั้นต่อไปได้</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-tertiary">
+          <summary><span class="acc-title">5. สีขั้นที่ 3 <em>Tertiary Colors</em></span><span class="acc-hint">แม่สี + สีขั้นที่ 2</span></summary>
+          <div class="acc-body">
+            <p>สีขั้นที่ 3 เกิดจากการผสมแม่สีกับสีขั้นที่ 2 ที่อยู่ติดกันบนวงล้อสี วงล้อสี 12 สีจะมีสีขั้นที่ 3 อยู่ 6 สี</p>
+            <div class="color-grid">
+              <div class="color-tile"><i style="background:#f4511e"></i><b>แดงส้ม</b><span>Red-Orange</span><small>ร้อนแรง กระตือรือร้น โดดเด่น</small></div>
+              <div class="color-tile"><i style="background:#ffb300"></i><b>เหลืองส้ม</b><span>Yellow-Orange</span><small>อบอุ่น สดใส เป็นมิตร</small></div>
+              <div class="color-tile"><i style="background:#9ccc65"></i><b>เหลืองเขียว</b><span>Yellow-Green</span><small>สดชื่น มีชีวิตชีวา เป็นธรรมชาติ</small></div>
+              <div class="color-tile"><i style="background:#00897b"></i><b>น้ำเงินเขียว</b><span>Blue-Green</span><small>เย็นสบาย สงบ ผ่อนคลาย</small></div>
+              <div class="color-tile"><i style="background:#4338ca"></i><b>น้ำเงินม่วง</b><span>Blue-Violet</span><small>ลึกลับ สุขุม มีเสน่ห์</small></div>
+              <div class="color-tile"><i style="background:#c2185b"></i><b>แดงม่วง</b><span>Red-Violet</span><small>หรูหรา มีพลัง โดดเด่น</small></div>
+            </div>
+            <p class="key"><b>ความสำคัญ</b> เพิ่มความละเอียดของเฉดสี ทำให้เลือกสีได้หลากหลายและจัดสีให้กลมกลืนได้ดีขึ้น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-temperature">
+          <summary><span class="acc-title">6. วรรณะของสี <em>Color Temperature</em></span><span class="acc-hint">สีร้อน vs สีเย็น</span></summary>
+          <div class="acc-body">
+            <p>วรรณะของสีคือการแบ่งสีตามความรู้สึกด้านอุณหภูมิ มี 2 กลุ่มหลัก</p>
+            <div class="two-col">
+              <div class="temp-card warm">
+                <div class="temp-strip"><i style="background:#c2185b"></i><i style="background:#e53935"></i><i style="background:#f4511e"></i><i style="background:#fb8c00"></i><i style="background:#ffb300"></i><i style="background:#fdd835"></i></div>
+                <h4>สีวรรณะร้อน (Warm Colors)</h4>
+                <p>แดง ส้ม เหลือง และสีที่มีส่วนผสมของสีเหล่านี้</p>
+                <ul><li>อบอุ่น กระตือรือร้น</li><li>สนุกสนาน ตื่นเต้น</li><li>ความรัก ความหลงใหล</li><li>โดดเด่น มีชีวิตชีวา</li></ul>
+                <p><b>เหมาะกับ</b> งานโฆษณา ประชาสัมพันธ์ งานเกี่ยวกับอาหาร และงานที่อยากดึงดูดสายตา</p>
+              </div>
+              <div class="temp-card cool">
+                <div class="temp-strip"><i style="background:#9ccc65"></i><i style="background:#43a047"></i><i style="background:#00897b"></i><i style="background:#1e5bd8"></i><i style="background:#4338ca"></i><i style="background:#7b1fa2"></i></div>
+                <h4>สีวรรณะเย็น (Cool Colors)</h4>
+                <p>น้ำเงิน เขียว ม่วง และสีที่มีส่วนผสมของสีเหล่านี้</p>
+                <ul><li>สงบ ผ่อนคลาย</li><li>น่าเชื่อถือ มั่นคง</li><li>สดชื่น เป็นธรรมชาติ</li><li>สุขุม ลึกลับ</li></ul>
+                <p><b>เหมาะกับ</b> งานด้านสุขภาพ ธรรมชาติ เทคโนโลยี ธุรกิจ และงานที่ต้องการความน่าเชื่อถือ</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="color-properties">
+          <summary><span class="acc-title">7. คุณสมบัติของสี <em>Properties of Color</em></span><span class="acc-hint">Hue · Saturation · Value</span></summary>
+          <div class="acc-body">
+            <p>สีแต่ละสีมีคุณสมบัติต่างกัน ซึ่งส่งผลต่อความโดดเด่นและความรู้สึกของงาน</p>
+            <dl class="prop-list">
+              <dt>สีแท้ (Hue)</dt>
+              <dd>ตัวตนของสีที่ทำให้เราแยกได้ว่าเป็นสีอะไร เช่น แดง เหลือง เขียว น้ำเงิน</dd>
+              <dt>ความอิ่มตัว (Saturation)</dt>
+              <dd>ความสดของสี สีอิ่มตัวสูงจะสดและเด่น สีอิ่มตัวต่ำจะหม่นหรือซีด
+                <span class="ramp"><i style="background:#e53935"></i><i style="background:#ce5653"></i><i style="background:#b87372"></i><i style="background:#a29090"></i></span></dd>
+              <dt>ค่าน้ำหนักสี (Value)</dt>
+              <dd>ความสว่าง-มืดของสี เติมขาวให้สว่างขึ้น หรือเติมดำให้มืดลง</dd>
+              <dt>สีอ่อน (Tint)</dt>
+              <dd>สีแท้ + สีขาว สว่างและนุ่มนวลขึ้น เช่น แดง + ขาว = ชมพู
+                <span class="ramp"><i style="background:#e53935"></i><i style="background:#ec6a68"></i><i style="background:#f29c9a"></i><i style="background:#f8cecc"></i></span></dd>
+              <dt>สีเข้ม (Shade)</dt>
+              <dd>สีแท้ + สีดำ มืดและเข้มขึ้น เช่น แดง + ดำ = แดงเข้ม
+                <span class="ramp"><i style="background:#e53935"></i><i style="background:#ac2b28"></i><i style="background:#721c1a"></i><i style="background:#451110"></i></span></dd>
+              <dt>สีหม่น (Tone)</dt>
+              <dd>สีแท้ + สีเทา ทำให้สีนุ่มลง ไม่สดจัดเกินไป
+                <span class="ramp"><i style="background:#e53935"></i><i style="background:#c74e4c"></i><i style="background:#ad605e"></i><i style="background:#947271"></i></span></dd>
+            </dl>
+            <p class="key"><b>ความสำคัญ</b> ช่วยคุมความสว่าง ความเข้ม และความสดของสีได้ตามต้องการ ทำให้งานมีมิติและน่าสนใจขึ้น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-complementary">
+          <summary><span class="acc-title">8. สีคู่ตรงข้าม <em>Complementary Colors</em></span><span class="acc-hint">ตัดกันแรง เด่นสุด</span></summary>
+          <div class="acc-body">
+            <div class="harmony">
+              <div class="mini-wheel"><svg viewBox="-50 -50 100 100"><line x1="0" y1="-34" x2="0" y2="34"/><circle cx="0" cy="-34" r="6"/><circle cx="0" cy="34" r="6"/></svg></div>
+              <div class="pairs">
+                <span class="pair"><i style="background:#e53935"></i><i style="background:#43a047"></i>แดง – เขียว</span>
+                <span class="pair"><i style="background:#fdd835"></i><i style="background:#7b1fa2"></i>เหลือง – ม่วง</span>
+                <span class="pair"><i style="background:#1e5bd8"></i><i style="background:#fb8c00"></i>น้ำเงิน – ส้ม</span>
+              </div>
+            </div>
+            <p>สีคู่ตรงข้ามคือสี 2 สีที่อยู่ตรงข้ามกันบนวงล้อสี เมื่อใช้คู่กันจะตัดกันชัดเจนและโดดเด่นมาก</p>
+            <h4>ลักษณะและความรู้สึก</h4>
+            <ul>
+              <li>แยกความต่างของสีได้ชัดเจน</li>
+              <li>ช่วยเน้นจุดสำคัญของงาน</li>
+              <li>ทำให้ภาพเด่นและสะดุดตา</li>
+              <li>ให้ความรู้สึกตื่นเต้นและมีพลัง</li>
+            </ul>
+            <p class="key"><b>การนำไปใช้</b> โปสเตอร์ โฆษณา โลโก้ บรรจุภัณฑ์ และงานที่อยากให้ข้อมูลหรือวัตถุสำคัญเด่นออกมาจากพื้นหลัง</p>
+            <p class="tip">💡 ใช้สีหนึ่งเป็นสีหลัก (พื้นที่มาก) อีกสีเป็นสีเน้น (พื้นที่น้อย) จะดูสวยกว่าใช้สองสีเท่า ๆ กัน</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-analogous">
+          <summary><span class="acc-title">9. สีข้างเคียง <em>Analogous Colors</em></span><span class="acc-hint">กลมกลืน สบายตา</span></summary>
+          <div class="acc-body">
+            <div class="harmony">
+              <div class="mini-wheel"><svg viewBox="-50 -50 100 100"><path d="M0 -34 A34 34 0 0 1 29.4 -17"/><circle cx="0" cy="-34" r="6"/><circle cx="17" cy="-29.4" r="6"/><circle cx="29.4" cy="-17" r="6"/></svg></div>
+              <div class="pairs">
+                <span class="pair"><i style="background:#e53935"></i><i style="background:#f4511e"></i><i style="background:#fb8c00"></i>แดง แดงส้ม ส้ม</span>
+                <span class="pair"><i style="background:#fdd835"></i><i style="background:#9ccc65"></i><i style="background:#43a047"></i>เหลือง เหลืองเขียว เขียว</span>
+                <span class="pair"><i style="background:#1e5bd8"></i><i style="background:#00897b"></i><i style="background:#43a047"></i>น้ำเงิน น้ำเงินเขียว เขียว</span>
+              </div>
+            </div>
+            <p>สีข้างเคียงคือสีที่อยู่ติดหรือใกล้กันบนวงล้อสี นิยมใช้ 3–5 สี ทำให้งานดูกลมกลืนและเป็นธรรมชาติ</p>
+            <h4>ลักษณะและความรู้สึก</h4>
+            <ul>
+              <li>กลมกลืนและต่อเนื่อง</li>
+              <li>เป็นระเบียบ สบายตา</li>
+              <li>บรรยากาศนุ่มนวล</li>
+              <li>สีไม่ขัดแย้งกัน</li>
+            </ul>
+            <p class="key"><b>การนำไปใช้</b> ภาพประกอบ การตกแต่งภายใน ภาพทิวทัศน์ และงานที่อยากให้สวยแบบกลมกลืน</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-triadic">
+          <summary><span class="acc-title">10. สีสามเหลี่ยม <em>Triadic Colors</em></span><span class="acc-hint">3 สี ห่างเท่ากัน</span></summary>
+          <div class="acc-body">
+            <div class="harmony">
+              <div class="mini-wheel"><svg viewBox="-50 -50 100 100"><polygon points="0,-34 29.4,17 -29.4,17"/><circle cx="0" cy="-34" r="6"/><circle cx="29.4" cy="17" r="6"/><circle cx="-29.4" cy="17" r="6"/></svg></div>
+              <div class="pairs">
+                <span class="pair"><i style="background:#e53935"></i><i style="background:#fdd835"></i><i style="background:#1e5bd8"></i>แดง เหลือง น้ำเงิน</span>
+                <span class="pair"><i style="background:#fb8c00"></i><i style="background:#43a047"></i><i style="background:#7b1fa2"></i>ส้ม เขียว ม่วง</span>
+              </div>
+            </div>
+            <p>สีสามเหลี่ยมคือการเลือก 3 สีที่ห่างกันเท่า ๆ กันบนวงล้อสี ลากเส้นเชื่อมแล้วได้รูปสามเหลี่ยม ได้ชุดสีที่ทั้งแตกต่างและสมดุล</p>
+            <h4>ลักษณะและความรู้สึก</h4>
+            <ul>
+              <li>สดใส มีชีวิตชีวา</li>
+              <li>มีสีหลากหลาย</li>
+              <li>สนุกสนาน โดดเด่น</li>
+              <li>สีต่างกันแต่ยังสมดุล</li>
+            </ul>
+            <p class="key"><b>การนำไปใช้</b> โปสเตอร์ ภาพประกอบ งานโฆษณา และงานที่อยากใช้หลายสีแต่ยังดูสมดุล</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-mono">
+          <summary><span class="acc-title">11. สีเอกรงค์ <em>Monochromatic Colors</em></span><span class="acc-hint">สีเดียว หลายระดับ</span></summary>
+          <div class="acc-body">
+            <div class="ramp ramp-lg"><i style="background:#c7d6f5"></i><i style="background:#8eadec"></i><i style="background:#5684e2"></i><i style="background:#1e5bd8"></i><i style="background:#154097"></i><i style="background:#0e2961"></i></div>
+            <p>สีเอกรงค์คือการใช้สีหลักสีเดียว แล้วปรับความสว่าง ความเข้ม และความสดให้ต่างกัน เช่น ใช้น้ำเงินหลายเฉด ตั้งแต่น้ำเงินอ่อนไปจนถึงน้ำเงินเข้ม</p>
+            <h4>ลักษณะและความรู้สึก</h4>
+            <ul>
+              <li>เรียบง่าย เป็นเอกภาพ</li>
+              <li>กลมกลืน สบายตา</li>
+              <li>เป็นระเบียบ</li>
+              <li>ทันสมัย มีเอกลักษณ์</li>
+            </ul>
+            <p class="key"><b>การนำไปใช้</b> เว็บไซต์ งานนำเสนอ โลโก้ โปสเตอร์ และงานสไตล์มินิมอล</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-psychology">
+          <summary><span class="acc-title">12. จิตวิทยาของสี <em>Color Psychology</em></span><span class="acc-hint">สีไหนสื่ออะไร</span></summary>
+          <div class="acc-body">
+            <p>จิตวิทยาของสีศึกษาว่าสีที่เราเห็นส่งผลต่ออารมณ์ ความรู้สึก และพฤติกรรมอย่างไร แต่ความหมายของสีอาจเปลี่ยนไปตามวัฒนธรรม ประสบการณ์ และบริบทการใช้งาน</p>
+            <div class="psy-grid">
+              <div class="psy"><i style="background:#e53935"></i><b>แดง</b><span>ความรัก ความหลงใหล พลัง ความกล้า ความเร่งด่วน ใช้ดึงความสนใจ</span></div>
+              <div class="psy"><i style="background:#fb8c00"></i><b>ส้ม</b><span>สนุกสนาน กระตือรือร้น อบอุ่น เป็นมิตร</span></div>
+              <div class="psy"><i style="background:#fdd835"></i><b>เหลือง</b><span>ความสุข สดใส ความหวัง ความคิดสร้างสรรค์</span></div>
+              <div class="psy"><i style="background:#43a047"></i><b>เขียว</b><span>ธรรมชาติ สมดุล การเติบโต สดชื่น</span></div>
+              <div class="psy"><i style="background:#1e5bd8"></i><b>น้ำเงิน</b><span>สงบ น่าเชื่อถือ มั่นคง มืออาชีพ</span></div>
+              <div class="psy"><i style="background:#7b1fa2"></i><b>ม่วง</b><span>หรูหรา ลึกลับ จินตนาการ ความคิดสร้างสรรค์</span></div>
+              <div class="psy"><i style="background:#f48fb1"></i><b>ชมพู</b><span>อ่อนโยน ความรัก นุ่มนวล โรแมนติก</span></div>
+              <div class="psy"><i style="background:#111111"></i><b>ดำ</b><span>หรูหรา เข้มแข็ง ลึกลับ จริงจัง</span></div>
+              <div class="psy"><i style="background:#ffffff"></i><b>ขาว</b><span>บริสุทธิ์ สะอาด เรียบง่าย สงบ</span></div>
+              <div class="psy"><i style="background:#9e9e9e"></i><b>เทา</b><span>เป็นกลาง สุขุม เรียบง่าย ทันสมัย</span></div>
+              <div class="psy"><i style="background:#795548"></i><b>น้ำตาล</b><span>อบอุ่น เป็นธรรมชาติ มั่นคง น่าเชื่อถือ</span></div>
+            </div>
+            <p class="key"><b>ความสำคัญ</b> ช่วยเลือกสีให้ตรงกับกลุ่มเป้าหมายและจุดประสงค์ของงาน เช่น ปุ่มโปรโมชันสีแดงเพื่อดึงความสนใจ หรือเว็บไซต์ธุรกิจสีน้ำเงินเพื่อความน่าเชื่อถือ</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-harmony">
+          <summary><span class="acc-title">13. ความกลมกลืนของสี <em>Color Harmony</em></span><span class="acc-hint">สีเข้ากัน ไม่ตีกัน</span></summary>
+          <div class="acc-body">
+            <p>ความกลมกลืนของสีคือการเลือกและจัดวางหลายสีให้สัมพันธ์กัน งานจึงดูสวย เป็นระเบียบ และสีไม่ขัดกันจนเกินไป ทำได้หลายวิธี เช่น เลือกสีที่อยู่ใกล้กันบนวงล้อสี หรือเลือกสีที่สว่างและสดใกล้เคียงกัน</p>
+            <h4>หลักการสร้างความกลมกลืน</h4>
+            <ul>
+              <li>เลือกสีที่สัมพันธ์กัน</li>
+              <li>อย่าใช้สีเยอะเกินไป</li>
+              <li>กำหนดสีหลักและสีรองให้ชัด</li>
+              <li>ใช้ความสว่างและความเข้มให้พอดี</li>
+              <li>จัดสีให้เข้ากับเนื้อหาและจุดประสงค์ของงาน</li>
+            </ul>
+            <p class="tip">💡 สูตรง่าย ๆ <b>60-30-10</b> : สีหลัก 60% สีรอง 30% สีเน้น 10%</p>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานสบายตา มีเอกภาพ และผู้ชมเข้าใจเนื้อหาหรือจุดประสงค์ของงานได้ง่ายขึ้น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-contrast">
+          <summary><span class="acc-title">14. ความแตกต่างของสี <em>Color Contrast</em></span><span class="acc-hint">สร้างจุดเด่น อ่านง่าย</span></summary>
+          <div class="acc-body">
+            <div class="contrast-demo">
+              <span style="background:#111;color:#fff">อ่านง่าย</span>
+              <span style="background:#fdd835;color:#4a148c">โดดเด่น</span>
+              <span style="background:#9e9e9e;color:#bdbdbd">อ่านยาก</span>
+            </div>
+            <p>ความแตกต่างของสีคือการนำสีที่มีคุณสมบัติต่างกันมาใช้ด้วยกัน เพื่อให้โดดเด่นและแยกองค์ประกอบในงานได้ชัด ความต่างเกิดได้จากสีแท้ ความสว่าง ความเข้ม และความอิ่มตัว</p>
+            <h4>ประเภทของความแตกต่าง</h4>
+            <ul>
+              <li><b>สีแท้ต่างกัน</b> เช่น แดงกับน้ำเงิน</li>
+              <li><b>น้ำหนักต่างกัน</b> เช่น ดำกับขาว</li>
+              <li><b>ความอิ่มตัวต่างกัน</b> เช่น สีสดกับสีหม่น</li>
+              <li><b>วรรณะต่างกัน</b> เช่น สีร้อนกับสีเย็น</li>
+              <li><b>สีคู่ตรงข้าม</b> เช่น เหลืองกับม่วง</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> สร้างจุดสนใจ ทำให้ข้อความอ่านง่าย แยกสิ่งสำคัญออกจากพื้นหลัง และทำให้งานสื่อสารได้มีพลังขึ้น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="color-application">
+          <summary><span class="acc-title">15. การนำทฤษฎีสีไปใช้ <em>Application of Color Theory</em></span><span class="acc-hint">ใช้จริงในงานแบบไหน</span></summary>
+          <div class="acc-body">
+            <p>ทฤษฎีสีใช้ได้กับงานศิลปะและงานออกแบบหลายประเภท ผู้ออกแบบต้องเลือกสีให้เข้ากับลักษณะงาน กลุ่มเป้าหมาย และสิ่งที่อยากสื่อสาร</p>
+            <ul>
+              <li><b>งานกราฟิก</b> ใช้สีทำให้โปสเตอร์ แบนเนอร์ และสื่อประชาสัมพันธ์โดดเด่น</li>
+              <li><b>งานเว็บไซต์</b> เลือกสีที่อ่านง่าย สบายตา และดูน่าเชื่อถือ</li>
+              <li><b>งานโลโก้</b> ใช้สีสร้างเอกลักษณ์ให้คนจำแบรนด์ได้ง่าย</li>
+              <li><b>งานบรรจุภัณฑ์</b> ใช้สีบอกประเภทสินค้า คุณภาพ และภาพลักษณ์</li>
+              <li><b>งานวาดภาพและจิตรกรรม</b> ใช้สีถ่ายทอดอารมณ์ สร้างแสงเงา และบรรยากาศ</li>
+              <li><b>งานสื่อโฆษณา</b> ใช้สีดึงความสนใจและช่วยให้คนจำข้อมูลหรือสินค้าได้</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ใช้ทฤษฎีสีถูกต้อง งานจะสวย สื่อสารได้ตรงจุด และตอบความต้องการของผู้ชมได้ดี</p>
+          </div>
+        </details>
+      </div>
+
+      <h3 class="table-title">สรุปทฤษฎีสี</h3>
+      <div class="table-wrap">
+        <table class="sum-table">
+          <thead><tr><th>หัวข้อ</th><th>ความหมายโดยย่อ</th></tr></thead>
+          <tbody>
+            <tr><td>1. การเกิดสี</td><td>การรับรู้สีจากแสงที่สะท้อนเข้าสู่ดวงตา</td></tr>
+            <tr><td>2. วงล้อสี</td><td>แผนภาพแสดงความสัมพันธ์ของสี</td></tr>
+            <tr><td>3. แม่สี</td><td>สีพื้นฐานสำหรับผสมสีอื่น</td></tr>
+            <tr><td>4. สีขั้นที่ 2</td><td>สีที่เกิดจากการผสมแม่สี</td></tr>
+            <tr><td>5. สีขั้นที่ 3</td><td>สีที่เกิดจากการผสมแม่สีกับสีขั้นที่ 2</td></tr>
+            <tr><td>6. วรรณะสี</td><td>การแบ่งสีเป็นโทนร้อนและโทนเย็น</td></tr>
+            <tr><td>7. คุณสมบัติของสี</td><td>สีแท้ ความอิ่มตัว และค่าน้ำหนัก</td></tr>
+            <tr><td>8. สีคู่ตรงข้าม</td><td>สีที่อยู่ตรงข้ามกันบนวงล้อสี</td></tr>
+            <tr><td>9. สีข้างเคียง</td><td>สีที่อยู่ติดกันบนวงล้อสี</td></tr>
+            <tr><td>10. สีสามเหลี่ยม</td><td>การเลือกสี 3 สีที่ห่างเท่ากัน</td></tr>
+            <tr><td>11. สีเอกรงค์</td><td>การใช้สีหลักสีเดียวหลายระดับ</td></tr>
+            <tr><td>12. จิตวิทยาของสี</td><td>ความสัมพันธ์ระหว่างสีกับความรู้สึก</td></tr>
+            <tr><td>13. ความกลมกลืน</td><td>การจัดสีให้สัมพันธ์กันอย่างลงตัว</td></tr>
+            <tr><td>14. ความแตกต่าง</td><td>การใช้สีที่แตกต่างเพื่อสร้างจุดเด่น</td></tr>
+            <tr><td>15. การประยุกต์ใช้</td><td>การนำทฤษฎีสีไปใช้ในงานออกแบบ</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="summary-box">
+        <h3>บทสรุป</h3>
+        <p>ทฤษฎีสีเป็นพื้นฐานสำคัญของงานศิลปะและการออกแบบ เพราะสีไม่ได้มีไว้แค่ทำให้งานสวย แต่ยังถ่ายทอดอารมณ์ สร้างเอกลักษณ์ และสื่อความหมายถึงผู้ชมได้ เมื่อเข้าใจวงล้อสี การผสมสี วรรณะสี และความสัมพันธ์ระหว่างสี ก็จะเลือกสีได้เหมาะสมและสร้างงานที่ดียิ่งขึ้น</p>
+      </div>
+    </section>
+
+    <!-- ============ 4) หลักการออกแบบ ============ -->
+    <section class="guide-section" id="principles">
+      <header class="section-head">
+        <span class="section-num">4</span>
+        <div>
+          <h2>หลักการออกแบบ <small>Principles of Design</small></h2>
+          <p class="lead">ถ้าองค์ประกอบศิลป์คือ "วัตถุดิบ" หลักการออกแบบก็คือ "วิธีปรุง" เป็นแนวทางในการนำจุด เส้น รูปร่าง รูปทรง สี น้ำหนัก พื้นผิว และพื้นที่ว่าง มาจัดวางอย่างเป็นระบบ ให้งานสวย สมดุล กลมกลืน และสื่อความหมายได้ดี</p>
+          <p>หลักการเหล่านี้ช่วยให้จัดองค์ประกอบได้เหมาะสม งานจึงมีเอกภาพ มีจุดเด่น และตอบโจทย์การใช้งานได้จริง</p>
+        </div>
+      </header>
+
+      <div class="acc-list">
+        <details class="acc" id="p-balance">
+          <summary><span class="acc-title">1. ความสมดุล <em>Balance</em></span><span class="acc-hint">ไม่หนักไปด้านใดด้านหนึ่ง</span></summary>
+          <div class="acc-body">
+            <div class="demo demo-3">
+              <figure><svg viewBox="0 0 100 70" aria-hidden="true"><line x1="50" y1="4" x2="50" y2="66" class="guide-line"/><rect x="14" y="20" width="26" height="30" rx="4" class="f1"/><rect x="60" y="20" width="26" height="30" rx="4" class="f1"/></svg><figcaption>สมมาตร</figcaption></figure>
+              <figure><svg viewBox="0 0 100 70" aria-hidden="true"><line x1="50" y1="4" x2="50" y2="66" class="guide-line"/><rect x="10" y="14" width="34" height="42" rx="4" class="f1"/><circle cx="64" cy="24" r="7" class="f3"/><circle cx="80" cy="40" r="7" class="f3"/><circle cx="64" cy="54" r="7" class="f3"/></svg><figcaption>อสมมาตร</figcaption></figure>
+              <figure><svg viewBox="0 0 100 70" aria-hidden="true"><g class="f2"><circle cx="50" cy="35" r="8"/><circle cx="50" cy="12" r="6"/><circle cx="50" cy="58" r="6"/><circle cx="27" cy="35" r="6"/><circle cx="73" cy="35" r="6"/><circle cx="34" cy="19" r="5"/><circle cx="66" cy="19" r="5"/><circle cx="34" cy="51" r="5"/><circle cx="66" cy="51" r="5"/></g></svg><figcaption>รัศมี</figcaption></figure>
+            </div>
+            <p>ความสมดุลคือการจัดองค์ประกอบให้ "น้ำหนักทางสายตา" พอดี ไม่มีด้านไหนหนักหรือเด่นเกินไป สมดุลไม่ได้แปลว่าต้องเหมือนกันทุกด้าน แต่คือการกระจายน้ำหนักให้พอดี</p>
+            <h4>ประเภทของความสมดุล</h4>
+            <ul>
+              <li><b>สมมาตร (Symmetrical)</b> สองด้านเหมือนหรือคล้ายกัน ให้ความรู้สึกเป็นระเบียบ มั่นคง สง่างาม</li>
+              <li><b>อสมมาตร (Asymmetrical)</b> สองด้านไม่เหมือนกัน แต่น้ำหนักทางสายตายังเท่ากัน เช่น วัตถุใหญ่ 1 ชิ้นด้านหนึ่ง กับวัตถุเล็กหลายชิ้นอีกด้าน ให้ความรู้สึกทันสมัยและมีชีวิตชีวา</li>
+              <li><b>รัศมี (Radial)</b> มีจุดศูนย์กลางแล้วกระจายออกโดยรอบ เช่น ดอกไม้ กังหัน วงกลมที่มีลายซ้ำ</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานดูมั่นคง ไม่เอียงไปด้านใด และผู้ชมมองทั้งภาพได้สบายตา</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-unity">
+          <summary><span class="acc-title">2. เอกภาพ <em>Unity</em></span><span class="acc-hint">ทุกส่วนไปทางเดียวกัน</span></summary>
+          <div class="acc-body">
+            <p>เอกภาพคือการทำให้ทุกส่วนของงานเชื่อมโยงกันจนเป็นชิ้นเดียว ไม่รู้สึกว่าแต่ละส่วนแยกกันหรือไม่เกี่ยวกัน ทุกองค์ประกอบควรช่วยส่งเสริมแนวคิดหลักของงาน</p>
+            <h4>สร้างเอกภาพได้โดย</h4>
+            <ul>
+              <li>ใช้สีที่สัมพันธ์กัน</li>
+              <li>เลือกแบบตัวอักษรที่เข้ากัน</li>
+              <li>ใช้รูปทรงและลวดลายที่สอดคล้องกัน</li>
+              <li>จัดวางองค์ประกอบให้ต่อเนื่อง</li>
+              <li>กำหนดแนวคิดหลักให้ชัดเจน</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานสมบูรณ์เป็นหนึ่งเดียว และผู้ชมเข้าใจแนวคิดได้ง่ายขึ้น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-harmony">
+          <summary><span class="acc-title">3. ความกลมกลืน <em>Harmony</em></span><span class="acc-hint">คล้ายกัน เข้ากัน</span></summary>
+          <div class="acc-body">
+            <p>ความกลมกลืนคือการนำองค์ประกอบที่คล้ายกันหรือสัมพันธ์กันมาจัดวางด้วยกัน งานจึงดูสอดคล้อง ไม่ขัดกันจนเกินไป และสวยอย่างเป็นธรรมชาติ</p>
+            <h4>ลักษณะของความกลมกลืน</h4>
+            <ul>
+              <li>ใช้สีโทนใกล้เคียงกัน</li>
+              <li>ใช้เส้นที่มีลักษณะสัมพันธ์กัน</li>
+              <li>ใช้รูปร่างที่คล้ายกัน</li>
+              <li>จัดวางให้ต่อเนื่อง</li>
+              <li>เลือกพื้นผิวที่เข้ากัน</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานสบายตา เป็นระเบียบ และองค์ประกอบดูเข้ากัน</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-contrast">
+          <summary><span class="acc-title">4. ความขัดแย้ง <em>Contrast</em></span><span class="acc-hint">ต่างกันจนเกิดจุดเด่น</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 320 70" aria-hidden="true">
+                <rect x="8" y="10" width="50" height="50" rx="6" fill="#111"/><rect x="58" y="10" width="50" height="50" rx="6" fill="#fff" stroke="#ccc"/>
+                <circle cx="150" cy="35" r="26" class="f1"/><circle cx="192" cy="50" r="9" class="f1"/>
+                <circle cx="245" cy="35" r="24" class="f2"/><rect x="278" y="12" width="36" height="46" class="f3"/>
+              </svg>
+              <p class="demo-cap">ต่างสี · ต่างขนาด · ต่างรูปร่าง</p>
+            </div>
+            <p>ความขัดแย้งคือการนำสิ่งที่ต่างกันมาใช้ด้วยกัน เพื่อให้เกิดความโดดเด่นและจุดสนใจ ความต่างเกิดได้จากสี ขนาด รูปร่าง ทิศทาง น้ำหนัก และพื้นผิว</p>
+            <h4>ตัวอย่างความขัดแย้ง</h4>
+            <ul>
+              <li><b>สี</b> ดำกับขาว</li>
+              <li><b>ขนาด</b> ใหญ่กับเล็ก</li>
+              <li><b>รูปร่าง</b> กลมกับเหลี่ยม</li>
+              <li><b>พื้นผิว</b> เรียบกับหยาบ</li>
+              <li><b>น้ำหนัก</b> อ่อนกับเข้ม</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> เพิ่มความน่าสนใจ ทำให้จุดสำคัญเด่น และแยกองค์ประกอบได้ชัด</p>
+            <p class="tip">💡 ความกลมกลืนกับความขัดแย้งต้องใช้คู่กัน: กลมกลืนมากไปงานจะจืด ขัดแย้งมากไปงานจะวุ่นวาย</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-emphasis">
+          <summary><span class="acc-title">5. การเน้น <em>Emphasis</em></span><span class="acc-hint">ทำให้จุดสำคัญเด่นสุด</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 320 70" aria-hidden="true">
+                <g class="f-soft"><circle cx="40" cy="35" r="12"/><circle cx="80" cy="35" r="12"/><circle cx="120" cy="35" r="12"/><circle cx="200" cy="35" r="12"/><circle cx="240" cy="35" r="12"/><circle cx="280" cy="35" r="12"/></g>
+                <circle cx="160" cy="35" r="16" fill="#ff7a59"/>
+              </svg>
+              <p class="demo-cap">สีที่ต่างจากรอบข้างดึงสายตาได้ทันที</p>
+            </div>
+            <p>การเน้นคือการทำให้บางส่วนเด่นกว่าส่วนอื่น เพื่อดึงสายตาผู้ชมไปที่จุดสำคัญ เช่น ข้อความหลัก ภาพสินค้า หรือสัญลักษณ์</p>
+            <h4>วิธีสร้างจุดเน้น</h4>
+            <ul>
+              <li>ใช้สีที่ต่างจากรอบข้าง</li>
+              <li>ทำให้ใหญ่กว่าส่วนอื่น</li>
+              <li>วางในตำแหน่งที่สะดุดตา</li>
+              <li>ใช้น้ำหนักหรือพื้นผิวที่ต่างออกไป</li>
+              <li>เว้นพื้นที่ว่างล้อมรอบสิ่งที่สำคัญ</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> กำหนดจุดสนใจ ทำให้ผู้ชมรับข้อมูลสำคัญได้เร็ว และสื่อสารได้มีประสิทธิภาพขึ้น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-rhythm">
+          <summary><span class="acc-title">6. จังหวะ <em>Rhythm</em></span><span class="acc-hint">ซ้ำ สลับ ไล่ระดับ ไหลลื่น</span></summary>
+          <div class="acc-body">
+            <div class="demo demo-4">
+              <figure><svg viewBox="0 0 100 40" aria-hidden="true"><g class="f1"><circle cx="14" cy="20" r="8"/><circle cx="38" cy="20" r="8"/><circle cx="62" cy="20" r="8"/><circle cx="86" cy="20" r="8"/></g></svg><figcaption>ซ้ำ</figcaption></figure>
+              <figure><svg viewBox="0 0 100 40" aria-hidden="true"><circle cx="14" cy="20" r="8" fill="#e53935"/><rect x="30" y="12" width="16" height="16" fill="#1e5bd8"/><circle cx="62" cy="20" r="8" fill="#e53935"/><rect x="78" y="12" width="16" height="16" fill="#1e5bd8"/></svg><figcaption>สลับ</figcaption></figure>
+              <figure><svg viewBox="0 0 100 40" aria-hidden="true"><g class="f2"><circle cx="12" cy="20" r="10"/><circle cx="38" cy="20" r="8"/><circle cx="60" cy="20" r="6"/><circle cx="78" cy="20" r="4"/><circle cx="91" cy="20" r="2.5"/></g></svg><figcaption>ก้าวหน้า</figcaption></figure>
+              <figure><svg viewBox="0 0 100 40" aria-hidden="true" class="s1"><path d="M4 20 q12 -16 24 0 t24 0 t24 0 t24 0"/><path d="M4 30 q12 -16 24 0 t24 0 t24 0 t24 0" style="opacity:.5"/></svg><figcaption>ไหลลื่น</figcaption></figure>
+            </div>
+            <p>จังหวะคือการจัดองค์ประกอบให้ซ้ำหรือเปลี่ยนแปลงอย่างเป็นลำดับ จนรู้สึกว่างานเคลื่อนไหวและต่อเนื่อง คล้ายจังหวะของเพลง</p>
+            <h4>ประเภทของจังหวะ</h4>
+            <ul>
+              <li><b>จังหวะซ้ำ</b> นำสิ่งเดิมมาเรียงซ้ำต่อกัน เช่น วงกลมขนาดเท่ากันหลายวง</li>
+              <li><b>จังหวะสลับ</b> สลับตั้งแต่ 2 แบบขึ้นไป เช่น แดงสลับน้ำเงิน</li>
+              <li><b>จังหวะก้าวหน้า</b> ค่อย ๆ เปลี่ยนขนาดหรือคุณสมบัติทีละขั้น เช่น วงกลมที่เล็กลงเรื่อย ๆ</li>
+              <li><b>จังหวะไหลลื่น</b> จัดให้ต่อเนื่องและพลิ้วไหว เช่น ลายคลื่นน้ำ</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> สร้างความต่อเนื่องและความเคลื่อนไหว ทำให้งานไม่น่าเบื่อ</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-repetition">
+          <summary><span class="acc-title">7. การทำซ้ำ <em>Repetition</em></span><span class="acc-hint">สร้างแพตเทิร์นและเอกลักษณ์</span></summary>
+          <div class="acc-body">
+            <p>การทำซ้ำคือการใช้องค์ประกอบแบบเดียวกันหรือคล้ายกันหลาย ๆ ครั้ง เพื่อสร้างรูปแบบและความต่อเนื่อง จะซ้ำรูปร่าง สี เส้น ขนาด หรือพื้นผิวก็ได้</p>
+            <h4>ลักษณะของการทำซ้ำ</h4>
+            <ul>
+              <li>ใช้รูปร่างเดิมซ้ำหลายครั้ง</li>
+              <li>ใช้สีเดียวกันในหลายตำแหน่ง</li>
+              <li>ใช้ลวดลายซ้ำอย่างเป็นระบบ</li>
+              <li>ใช้ตัวอักษรหรือสัญลักษณ์แบบเดียวกัน</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> สร้างเอกลักษณ์และความเป็นระเบียบ ทำให้คนจำได้ง่าย เหมาะกับงานลวดลาย บรรจุภัณฑ์ และอัตลักษณ์แบรนด์</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-proportion">
+          <summary><span class="acc-title">8. สัดส่วน <em>Proportion</em></span><span class="acc-hint">ขนาดที่พอดีกัน</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 320 110" aria-hidden="true">
+                <rect x="79" y="6" width="161.8" height="100" class="golden-a"/>
+                <rect x="179" y="6" width="61.8" height="61.8" class="golden-b"/>
+                <line x1="179" y1="6" x2="179" y2="106" class="golden-b"/>
+                <path d="M79 106 A100 100 0 0 1 179 6 A61.8 61.8 0 0 1 240.8 67.8 A38.2 38.2 0 0 1 202.6 106" class="golden-spiral"/>
+                <text x="125" y="62" class="svg-label">1</text><text x="196" y="94" class="svg-label">0.618</text>
+              </svg>
+              <p class="demo-cap">สัดส่วนทองคำ ประมาณ 1 : 1.618</p>
+            </div>
+            <p>สัดส่วนคือความสัมพันธ์ของขนาดระหว่างส่วนต่าง ๆ ในงาน เช่น ความกว้าง ความยาว ความสูง ถ้ากำหนดสัดส่วนดี งานจะดูเป็นธรรมชาติและสมดุล</p>
+            <h4>ลักษณะของสัดส่วน</h4>
+            <ul>
+              <li><b>สัดส่วนเท่ากัน</b> ทุกส่วนขนาดเท่ากัน</li>
+              <li><b>สัดส่วนต่างกัน</b> ทำขนาดให้ต่างกันเพื่อสร้างจุดเด่น</li>
+              <li><b>สัดส่วนตามธรรมชาติ</b> ขนาดสัมพันธ์กับของจริงที่เราเห็น</li>
+              <li><b>สัดส่วนทองคำ (Golden Ratio)</b> อัตราส่วนประมาณ 1 : 1.618 ใช้ช่วยกำหนดขนาดและจัดองค์ประกอบ</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานดูพอดี ไม่ผิดสัดส่วน และแต่ละส่วนสัมพันธ์กัน</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-movement">
+          <summary><span class="acc-title">9. ความเคลื่อนไหว <em>Movement</em></span><span class="acc-hint">ภาพนิ่งที่ดูเคลื่อนที่</span></summary>
+          <div class="acc-body">
+            <p>ความเคลื่อนไหวคือการจัดองค์ประกอบให้รู้สึกว่าภาพกำลังเคลื่อนที่หรือมีทิศทาง ทั้งที่เป็นภาพนิ่ง สร้างได้ด้วยเส้น รูปร่าง สี และการจัดวาง</p>
+            <h4>วิธีสร้างความเคลื่อนไหว</h4>
+            <ul>
+              <li>ใช้เส้นเฉียงหรือเส้นโค้ง</li>
+              <li>วางวัตถุให้มีทิศทางต่อเนื่องกัน</li>
+              <li>ใช้รูปทรงซ้ำแต่เปลี่ยนขนาดหรือตำแหน่ง</li>
+              <li>ไล่ระดับสีหรือความสว่าง</li>
+              <li>ใช้เส้นนำสายตากำหนดทิศทางการมอง</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานมีชีวิตชีวา ไม่หยุดนิ่ง และพาสายตาผู้ชมไปทั่วภาพอย่างเป็นธรรมชาติ</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-hierarchy">
+          <summary><span class="acc-title">10. การจัดลำดับความสำคัญ <em>Hierarchy</em></span><span class="acc-hint">อ่านอะไรก่อน-หลัง</span></summary>
+          <div class="acc-body">
+            <div class="hierarchy-demo" aria-hidden="true">
+              <span class="h1">หัวข้อหลัก</span>
+              <span class="h2">หัวข้อรองอธิบายเพิ่มเติม</span>
+              <span class="h3">รายละเอียดเล็ก ๆ อ่านทีหลัง</span>
+            </div>
+            <p>การจัดลำดับความสำคัญคือการทำให้ส่วนต่าง ๆ มีความสำคัญไม่เท่ากัน ผู้ชมจะได้รับข้อมูลจากสิ่งที่สำคัญที่สุดก่อน แล้วค่อยไล่ไปส่วนที่รองลงมา</p>
+            <h4>วิธีจัดลำดับความสำคัญ</h4>
+            <ul>
+              <li>ทำขนาดข้อความให้ต่างกัน</li>
+              <li>ใช้สีเน้นข้อมูลสำคัญ</li>
+              <li>วางตำแหน่งตามลำดับการอ่าน</li>
+              <li>ใช้ตัวหนา-ตัวบางแยกหัวข้อหลักกับหัวข้อรอง</li>
+              <li>ให้พื้นที่กับข้อมูลสำคัญมากกว่า</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานสื่อสารชัด ผู้ชมเข้าใจเร็ว และไม่สับสน</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-simplicity">
+          <summary><span class="acc-title">11. ความเรียบง่าย <em>Simplicity</em></span><span class="acc-hint">น้อยแต่ชัด</span></summary>
+          <div class="acc-body">
+            <p>ความเรียบง่ายคือการใช้องค์ประกอบเท่าที่จำเป็น ตัดรายละเอียดที่ไม่ช่วยสื่อสารออกไป งานจึงชัดเจน เข้าใจง่าย ไม่ซับซ้อนเกินไป</p>
+            <h4>ลักษณะของความเรียบง่าย</h4>
+            <ul>
+              <li>ใช้องค์ประกอบน้อยแต่มีความหมาย</li>
+              <li>ใช้จำนวนสีพอเหมาะ</li>
+              <li>จัดข้อความและภาพอย่างเป็นระเบียบ</li>
+              <li>ใช้พื้นที่ว่างให้เกิดประโยชน์</li>
+              <li>ตัดรายละเอียดที่ทำให้ผู้ชมเสียสมาธิ</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> งานดูสะอาดตา ทันสมัย และสื่อแนวคิดหลักได้ตรงประเด็น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-variety">
+          <summary><span class="acc-title">12. ความหลากหลาย <em>Variety</em></span><span class="acc-hint">ต่างกันแต่ยังไปด้วยกัน</span></summary>
+          <div class="acc-body">
+            <p>ความหลากหลายคือการนำสิ่งที่ต่างกันมาใช้ร่วมกัน เพื่อให้งานน่าสนใจ ไม่ซ้ำซากจำเจ แต่ต้องคุมให้ความต่างนั้นยังเกี่ยวข้องกับแนวคิดหลักของงาน</p>
+            <h4>วิธีสร้างความหลากหลาย</h4>
+            <ul>
+              <li>ใช้หลายสีที่ยังสัมพันธ์กัน</li>
+              <li>ใช้รูปร่างและรูปทรงที่ต่างกัน</li>
+              <li>ผสมเส้นหนากับเส้นบาง</li>
+              <li>ใช้พื้นผิวที่ต่างกัน</li>
+              <li>ปรับขนาดและตำแหน่งขององค์ประกอบ</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> เพิ่มความน่าสนใจ สร้างจุดเด่น และทำให้งานมีรายละเอียดหลากหลายขึ้น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="p-composition">
+          <summary><span class="acc-title">13. การจัดวางองค์ประกอบ <em>Composition</em></span><span class="acc-hint">ภาพรวมทั้งหมด</span></summary>
+          <div class="acc-body">
+            <p>การจัดวางองค์ประกอบคือการนำทุกส่วนของงานมาจัดเรียงในกรอบภาพอย่างเหมาะสม โดยคิดถึงตำแหน่ง ขนาด ทิศทาง และความสัมพันธ์ของทุกอย่าง ให้งานสมดุลและสื่อสารได้ชัด</p>
+            <h4>รูปแบบการจัดวาง</h4>
+            <ul>
+              <li><b>สมมาตร</b> สองด้านสมดุลกัน</li>
+              <li><b>อสมมาตร</b> สิ่งที่ต่างกันแต่จัดให้สมดุล</li>
+              <li><b>กึ่งกลาง</b> วางสิ่งสำคัญไว้ตรงกลาง</li>
+              <li><b>กฎสามส่วน (Rule of Thirds)</b> แบ่งภาพเป็น 3 ส่วนทั้งแนวตั้งและแนวนอน ใช้กำหนดตำแหน่งจุดสนใจ</li>
+              <li><b>เส้นนำสายตา</b> ใช้แนวเส้นหรือทิศทางพาสายตาไปที่จุดสำคัญ</li>
+            </ul>
+            <p class="key"><b>ความสำคัญ</b> ทำให้งานมีโครงสร้างชัดเจน เป็นระเบียบ และผู้ชมเห็นความสัมพันธ์ของทุกส่วน</p>
+            <p class="more"><a href="#composition">ดูการจัดองค์ประกอบภาพ 14 แบบในหัวข้อที่ 5 →</a></p>
+          </div>
+        </details>
+      </div>
+
+      <h3 class="table-title">สรุปหลักการออกแบบ</h3>
+      <div class="table-wrap">
+        <table class="sum-table">
+          <thead><tr><th>ลำดับ</th><th>หลักการออกแบบ</th><th>หน้าที่สำคัญ</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>ความสมดุล (Balance)</td><td>กระจายน้ำหนักทางสายตา</td></tr>
+            <tr><td>2</td><td>เอกภาพ (Unity)</td><td>ทำให้องค์ประกอบเป็นหนึ่งเดียว</td></tr>
+            <tr><td>3</td><td>ความกลมกลืน (Harmony)</td><td>สร้างความสัมพันธ์ขององค์ประกอบ</td></tr>
+            <tr><td>4</td><td>ความขัดแย้ง (Contrast)</td><td>สร้างความแตกต่างและจุดเด่น</td></tr>
+            <tr><td>5</td><td>การเน้น (Emphasis)</td><td>ดึงดูดความสนใจ</td></tr>
+            <tr><td>6</td><td>จังหวะ (Rhythm)</td><td>สร้างความต่อเนื่องและเคลื่อนไหว</td></tr>
+            <tr><td>7</td><td>การทำซ้ำ (Repetition)</td><td>สร้างรูปแบบและเอกลักษณ์</td></tr>
+            <tr><td>8</td><td>สัดส่วน (Proportion)</td><td>กำหนดความสัมพันธ์ของขนาด</td></tr>
+            <tr><td>9</td><td>ความเคลื่อนไหว (Movement)</td><td>สร้างทิศทางให้ภาพ</td></tr>
+            <tr><td>10</td><td>การจัดลำดับความสำคัญ (Hierarchy)</td><td>จัดระดับข้อมูล</td></tr>
+            <tr><td>11</td><td>ความเรียบง่าย (Simplicity)</td><td>ลดรายละเอียดที่ไม่จำเป็น</td></tr>
+            <tr><td>12</td><td>ความหลากหลาย (Variety)</td><td>เพิ่มความน่าสนใจ</td></tr>
+            <tr><td>13</td><td>การจัดวางองค์ประกอบ (Composition)</td><td>จัดระบบภาพโดยรวม</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="summary-box">
+        <h3>บทสรุป</h3>
+        <p>หลักการออกแบบคือแนวทางสำคัญของงานศิลปะและงานออกแบบทุกประเภท ช่วยให้จัดองค์ประกอบศิลป์ได้อย่างเป็นระบบ งานจึงสวย สมดุล กลมกลืน และน่าสนใจ แต่ละหลักการมีหน้าที่ต่างกัน แต่ใช้ร่วมกันได้ เพื่อให้งานสมบูรณ์และสื่อแนวคิดของผู้ออกแบบได้ดีที่สุด</p>
+      </div>
+    </section>
+
+    <!-- ============ 5) การจัดองค์ประกอบภาพ ============ -->
+    <section class="guide-section" id="composition">
+      <header class="section-head">
+        <span class="section-num">5</span>
+        <div>
+          <h2>การจัดองค์ประกอบภาพ <small>Composition</small></h2>
+          <p class="lead">การจัดองค์ประกอบภาพคือการวางจุด เส้น รูปร่าง รูปทรง สี แสงเงา พื้นผิว และพื้นที่ว่าง ไว้ในตำแหน่งที่เหมาะสม ให้ภาพสวย สมดุล เป็นระเบียบ และเล่าเรื่องหรือแนวคิดถึงผู้ชมได้ดี</p>
+          <p>ไม่ได้มีแค่เรื่องความสวย แต่ยังช่วยกำหนดจุดสนใจ คุมทิศทางสายตา สร้างมิติ และจัดลำดับความสำคัญในภาพ เป็นพื้นฐานของทั้งงานศิลปะ การถ่ายภาพ และงานกราฟิก</p>
+        </div>
+      </header>
+
+      <div class="acc-list">
+        <details class="acc" id="c-symmetry">
+          <summary><span class="acc-title">1. แบบสมมาตร <em>Symmetrical</em></span><span class="acc-hint">ซ้าย-ขวาเหมือนกัน</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><line class="guide-line" x1="60" y1="4" x2="60" y2="76"/><circle class="f1" cx="60" cy="40" r="14"/><rect class="f3" x="18" y="30" width="14" height="20" rx="3"/><rect class="f3" x="88" y="30" width="14" height="20" rx="3"/></svg>
+            <div>
+              <p>จัดให้สองด้านของภาพสมดุลกัน ฝั่งซ้ายและขวาเหมือนหรือคล้ายกัน เมื่อแบ่งครึ่งภาพจะเห็นว่าสองฝั่งสัมพันธ์กันชัดเจน</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>วางวัตถุหลักไว้กลางภาพ</li><li>สองฝั่งมีขนาดหรือรูปร่างใกล้เคียงกัน</li><li>น้ำหนักทางสายตากระจายเท่ากัน</li><li>ดูเป็นระเบียบและมั่นคง</li></ul>
+              <p><b>ความรู้สึก</b> สงบ มั่นคง เป็นระเบียบ น่าเชื่อถือ สง่างาม</p>
+              <p><b>การนำไปใช้</b> ภาพสถาปัตยกรรม ภาพบุคคล ภาพสะท้อนในน้ำ โลโก้ และโปสเตอร์ที่ต้องการความเป็นระเบียบ</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-asymmetry">
+          <summary><span class="acc-title">2. แบบอสมมาตร <em>Asymmetrical</em></span><span class="acc-hint">ต่างกันแต่ยังสมดุล</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><rect class="f1" x="14" y="16" width="40" height="50" rx="5"/><circle class="f3" cx="80" cy="24" r="7"/><circle class="f3" cx="98" cy="44" r="7"/><circle class="f3" cx="78" cy="60" r="7"/></svg>
+            <div>
+              <p>สองฝั่งของภาพต่างกัน แต่ยังสมดุลทางสายตา โดยใช้ขนาด สี รูปร่าง หรือจำนวนวัตถุมาถ่วงน้ำหนักกัน</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>ไม่ต้องวางวัตถุหลักไว้ตรงกลาง</li><li>ใช้วัตถุขนาดต่างกัน</li><li>ใช้สีเข้มกับสีอ่อนช่วยถ่วงสมดุล</li><li>จัดวางได้อิสระ ไม่ยึดรูปแบบตายตัว</li></ul>
+              <p><b>ความรู้สึก</b> ทันสมัย สร้างสรรค์ มีชีวิตชีวา อิสระ</p>
+              <p><b>การนำไปใช้</b> โปสเตอร์ นิตยสาร เว็บไซต์ งานโฆษณา และภาพถ่ายแนวสร้างสรรค์</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-central">
+          <summary><span class="acc-title">3. แบบจุดศูนย์กลาง <em>Central</em></span><span class="acc-hint">เด่นตรงกลาง เห็นทันที</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><circle class="ring" cx="60" cy="40" r="32"/><circle class="ring" cx="60" cy="40" r="24"/><circle class="f1" cx="60" cy="40" r="15"/></svg>
+            <div>
+              <p>วางวัตถุหลักไว้กลางภาพ ให้ผู้ชมเห็นจุดสำคัญได้ทันที ส่วนองค์ประกอบอื่นมีหน้าที่ช่วยขับให้วัตถุหลักเด่นขึ้น</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>วางวัตถุหลักตรงกลางภาพ</li><li>ใช้พื้นที่รอบ ๆ ช่วยเน้นจุดสนใจ</li><li>ตัดรายละเอียดรอบวัตถุที่ไม่จำเป็น</li><li>ใช้แสง สี หรือความต่างช่วยให้เด่น</li></ul>
+              <p><b>ความรู้สึก</b> ชัดเจน มั่นคง โดดเด่น เป็นทางการ</p>
+              <p><b>การนำไปใช้</b> ภาพบุคคล ภาพสินค้า ภาพอาหาร ภาพผลิตภัณฑ์ และโปสเตอร์ที่อยากเน้นวัตถุหลัก</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-thirds">
+          <summary><span class="acc-title">4. กฎสามส่วน <em>Rule of Thirds</em></span><span class="acc-hint">วางจุดสนใจที่จุดตัด</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><g class="guide-line"><line x1="40" y1="2" x2="40" y2="78"/><line x1="80" y1="2" x2="80" y2="78"/><line x1="2" y1="26.7" x2="118" y2="26.7"/><line x1="2" y1="53.3" x2="118" y2="53.3"/></g><g class="f-soft"><circle cx="40" cy="26.7" r="2.5"/><circle cx="40" cy="53.3" r="2.5"/><circle cx="80" cy="53.3" r="2.5"/></g><circle class="f1" cx="80" cy="26.7" r="9"/></svg>
+            <div>
+              <p>แบ่งภาพเป็น 3 ส่วนเท่า ๆ กันทั้งแนวตั้งและแนวนอน จะได้เส้นแบ่ง 4 เส้นและจุดตัด 4 จุด แล้ววางสิ่งสำคัญไว้บนเส้นหรือจุดตัดเหล่านั้น</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>แบ่งภาพเป็น 9 ช่องเท่ากัน</li><li>วางวัตถุหลักที่จุดตัดของเส้น</li><li>ใช้เส้นแนวนอนกำหนดตำแหน่งเส้นขอบฟ้า</li><li>เว้นที่ว่างอีกด้านให้ภาพสมดุลและมีพื้นที่หายใจ</li></ul>
+              <p><b>ความรู้สึก</b> สมดุล เป็นธรรมชาติ น่าสนใจ ไม่จำเจ</p>
+              <p><b>การนำไปใช้</b> ภาพทิวทัศน์ ภาพบุคคล ภาพสัตว์ ภาพสินค้า และโปสเตอร์</p>
+              <p class="tip">💡 กล้องมือถือส่วนใหญ่เปิด "เส้นตาราง (Grid)" ได้ในการตั้งค่า ช่วยฝึกกฎสามส่วนได้ง่ายมาก</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-leading">
+          <summary><span class="acc-title">5. เส้นนำสายตา <em>Leading Lines</em></span><span class="acc-hint">พาสายตาไปที่จุดหมาย</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><g class="s1"><line x1="20" y1="78" x2="58" y2="30"/><line x1="100" y1="78" x2="62" y2="30"/></g><circle class="f1" cx="60" cy="26" r="6"/></svg>
+            <div>
+              <p>ใช้เส้นหรือแนวของสิ่งต่าง ๆ ในภาพพาสายตาผู้ชมไปยังจุดสนใจ เส้นอาจมาจากถนน ทางเดิน รั้ว สะพาน อาคาร หรือธรรมชาติ</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>ใช้เส้นกำหนดทิศทางการมอง</li><li>พาสายตาจากด้านหน้าไปด้านหลัง</li><li>ใช้ได้ทั้งเส้นตรง เส้นโค้ง และเส้นเฉียง</li><li>ช่วยสร้างความลึกและมิติ</li></ul>
+              <p><b>ความรู้สึก</b> ต่อเนื่อง เคลื่อนไหว ลึก เหมือนกำลังเดินทาง</p>
+              <p><b>การนำไปใช้</b> ภาพถนน สถาปัตยกรรม ภูมิทัศน์ และภาพที่อยากเน้นจุดหมายปลายทาง</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-diagonal">
+          <summary><span class="acc-title">6. เส้นทแยงมุม <em>Diagonal</em></span><span class="acc-hint">พลังและความเร็ว</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><line class="guide-line" x1="4" y1="76" x2="116" y2="4"/><circle class="f3" cx="26" cy="62" r="6"/><circle class="f2" cx="60" cy="40" r="9"/><circle class="f1" cx="94" cy="18" r="12"/></svg>
+            <div>
+              <p>จัดวัตถุให้เรียงเป็นแนวเฉียงจากมุมหนึ่งไปอีกมุมของภาพ เพื่อสร้างความเคลื่อนไหวและความน่าสนใจ</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>ใช้เส้นเฉียงเป็นแนวหลัก</li><li>จัดจากซ้ายล่างไปขวาบน หรือกลับกันก็ได้</li><li>ต่างจากการจัดแนวนอนและแนวตั้งทั่วไป</li><li>เพิ่มความรู้สึกของทิศทางและพลัง</li></ul>
+              <p><b>ความรู้สึก</b> รวดเร็ว ตื่นเต้น มีพลัง เคลื่อนไหว</p>
+              <p><b>การนำไปใช้</b> ภาพกีฬา ภาพแอ็กชัน ภาพสถาปัตยกรรม และงานกราฟิกที่อยากให้โดดเด่น</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-framing">
+          <summary><span class="acc-title">7. กรอบภาพ <em>Framing</em></span><span class="acc-hint">ใช้ของรอบตัวเป็นกรอบ</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><path class="f-frame" fill-rule="evenodd" d="M2 2 H118 V78 H2 Z M34 76 V36 A26 26 0 0 1 86 36 V76 Z"/><circle class="f1" cx="60" cy="54" r="10"/></svg>
+            <div>
+              <p>ใช้สิ่งต่าง ๆ ในภาพมาเป็นกรอบล้อมวัตถุหลัก เพื่อเน้นจุดสนใจและแยกวัตถุออกจากสิ่งรอบข้าง กรอบอาจมาจากธรรมชาติ เช่น กิ่งไม้ ใบไม้ ช่องระหว่างต้นไม้ หรือสิ่งที่คนสร้าง เช่น ประตู หน้าต่าง ซุ้ม</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>มีสิ่งล้อมรอบวัตถุหลัก</li><li>แยกจุดสนใจออกจากพื้นหลัง</li><li>ใช้กรอบครบ 4 ด้านหรือแค่บางด้านก็ได้</li><li>เพิ่มมิติและความลึก</li></ul>
+              <p><b>ความรู้สึก</b> น่าสนใจ เป็นส่วนตัว ลึกลับ เน้นจุดสำคัญ</p>
+              <p><b>การนำไปใช้</b> ภาพบุคคล ภาพธรรมชาติ ภาพสถาปัตยกรรม และภาพทิวทัศน์</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-negative">
+          <summary><span class="acc-title">8. พื้นที่ว่าง <em>Negative Space</em></span><span class="acc-hint">ที่ว่างทำให้เด่น</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><circle class="f1" cx="88" cy="54" r="7"/></svg>
+            <div>
+              <p>เว้นพื้นที่โล่งรอบวัตถุหลักให้มากพอ วัตถุจะเด่นและไม่ถูกสิ่งอื่นรบกวน พื้นที่ว่างไม่ใช่พื้นที่ไร้ประโยชน์ แต่เป็นส่วนหนึ่งของการออกแบบที่ช่วยสร้างสมดุลและบรรยากาศ</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>มีวัตถุเด่นแค่ไม่กี่ชิ้น</li><li>เว้นที่ว่างรอบวัตถุอย่างเหมาะสม</li><li>ตัดรายละเอียดที่ไม่จำเป็น</li><li>ใช้ที่ว่างพาสายตาไปยังจุดสนใจ</li></ul>
+              <p><b>ความรู้สึก</b> สงบ เรียบง่าย หรูหรา อิสระ</p>
+              <p><b>การนำไปใช้</b> งานมินิมอล ภาพสินค้า ภาพโฆษณา โลโก้ และภาพถ่ายแนวศิลปะ</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-perspective">
+          <summary><span class="acc-title">9. ทัศนมิติ <em>Perspective</em></span><span class="acc-hint">ใกล้ใหญ่ ไกลเล็ก</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><line class="guide-line" x1="2" y1="34" x2="118" y2="34"/><g class="s1" style="stroke-width:1.5"><line x1="2" y1="78" x2="60" y2="34"/><line x1="118" y1="78" x2="60" y2="34"/><line x1="2" y1="4" x2="60" y2="34"/><line x1="118" y1="4" x2="60" y2="34"/></g><rect class="f3" x="22" y="44" width="10" height="20"/><rect class="f3" x="38" y="40" width="6" height="11"/><circle class="f1" cx="60" cy="34" r="3.5"/></svg>
+            <div>
+              <p>จัดภาพตามหลักการมองเห็นระยะใกล้-ไกล เพื่อให้รู้สึกถึงความลึกและระยะห่าง แม้ภาพจะอยู่บนพื้นผิว 2 มิติ</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>ของที่อยู่ใกล้ดูใหญ่กว่าของที่อยู่ไกล</li><li>เส้นขนานที่ทอดลึกเข้าไปจะดูเหมือนมาบรรจบกัน</li><li>ใช้จุดรวมสายตา (Vanishing Point) สร้างความลึก</li><li>ใช้ขนาด ตำแหน่ง และรายละเอียดช่วยบอกระยะ</li></ul>
+              <h4>รูปแบบของทัศนมิติ</h4>
+              <ul><li><b>แบบจุดเดียว (One-Point)</b> มีจุดรวมสายตา 1 จุด</li><li><b>แบบสองจุด (Two-Point)</b> มีจุดรวมสายตา 2 จุด</li><li><b>แบบสามจุด (Three-Point)</b> มีจุดรวมสายตา 3 จุด ใช้กับมุมมองที่สูงหรือต่ำมาก</li></ul>
+              <p><b>ความรู้สึก</b> ลึก กว้างขวาง มีระยะทาง สมจริง</p>
+              <p><b>การนำไปใช้</b> วาดสถาปัตยกรรม ออกแบบฉากเกม วาดทิวทัศน์ และถ่ายภาพถนน</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-fill">
+          <summary><span class="acc-title">10. เติมเต็มกรอบภาพ <em>Fill the Frame</em></span><span class="acc-hint">ใหญ่เต็มภาพ เห็นรายละเอียด</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><defs><clipPath id="cpFill"><rect x="1" y="1" width="118" height="78" rx="6"/></clipPath></defs><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><circle class="f1" cx="60" cy="42" r="50" clip-path="url(#cpFill)"/><circle class="f-bg" cx="48" cy="34" r="6"/></svg>
+            <div>
+              <p>ให้วัตถุหลักมีขนาดใหญ่จนกินพื้นที่ส่วนใหญ่ของภาพ เพื่อลดที่ว่างและรายละเอียดรอบข้างที่ไม่จำเป็น</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>วัตถุหลักใหญ่เมื่อเทียบกับภาพ</li><li>เน้นรายละเอียดของวัตถุ</li><li>ลดสิ่งรบกวนจากพื้นหลัง</li><li>อาจถ่ายหรือวาดระยะใกล้มาก ๆ</li></ul>
+              <p><b>ความรู้สึก</b> โดดเด่น ชัดเจน เข้มข้น ใกล้ชิด</p>
+              <p><b>การนำไปใช้</b> ภาพอาหาร ภาพสินค้า ภาพบุคคล ภาพมาโคร และโฆษณาที่อยากโชว์รายละเอียดสินค้า</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-pattern">
+          <summary><span class="acc-title">11. ลวดลายซ้ำ <em>Pattern</em></span><span class="acc-hint">ซ้ำจนเป็นลาย</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><g class="f2"><circle cx="18" cy="18" r="6"/><circle cx="46" cy="18" r="6"/><circle cx="74" cy="18" r="6"/><circle cx="102" cy="18" r="6"/><circle cx="32" cy="40" r="6"/><circle cx="60" cy="40" r="6"/><circle cx="88" cy="40" r="6"/><circle cx="18" cy="62" r="6"/><circle cx="46" cy="62" r="6"/><circle cx="74" cy="62" r="6"/><circle cx="102" cy="62" r="6"/></g><circle class="f1" cx="60" cy="40" r="6"/></svg>
+            <div>
+              <p>ใช้รูปร่าง เส้น สี หรือวัตถุที่เหมือนหรือคล้ายกันมาเรียงซ้ำต่อเนื่อง จนเกิดเป็นลวดลายที่เป็นระเบียบและน่าสนใจ</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>มีรูปแบบหรือองค์ประกอบที่ซ้ำกัน</li><li>เรียงเป็นแถว คอลัมน์ หรือแบบอิสระก็ได้</li><li>ขนาดและสีเหมือนกันหรือต่างกันเล็กน้อย</li><li>สร้างจังหวะและความต่อเนื่อง</li></ul>
+              <p><b>ความรู้สึก</b> เป็นระเบียบ ต่อเนื่อง สม่ำเสมอ สวยงาม</p>
+              <p><b>การนำไปใช้</b> ออกแบบลวดลาย ภาพถ่ายสถาปัตยกรรม งานตกแต่ง และบรรจุภัณฑ์</p>
+              <p class="tip">💡 ลองทำลายซ้ำแล้ว "ทำลาย" มัน 1 จุด (เช่น เปลี่ยนสีวงกลมวงเดียว) จะได้จุดเด่นทันที</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-triangle">
+          <summary><span class="acc-title">12. แบบสามเหลี่ยม <em>Triangle</em></span><span class="acc-hint">โครงสร้างมั่นคง</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><polygon class="guide-line" points="60,12 98,66 22,66" fill="none"/><circle class="f1" cx="60" cy="16" r="9"/><circle class="f2" cx="26" cy="62" r="9"/><circle class="f3" cx="94" cy="62" r="9"/></svg>
+            <div>
+              <p>จัดวัตถุให้เรียงกันเป็นรูปสามเหลี่ยม อาจมาจากวัตถุ 3 ชิ้น หรือจัดให้มียอดและฐานเป็นสามเหลี่ยม</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>มีจุดสำคัญอย่างน้อย 3 ตำแหน่ง</li><li>จัดให้เกิดโครงสร้างสามเหลี่ยม</li><li>ใช้ได้ทั้งสามเหลี่ยมตั้งตรงและกลับหัว</li><li>ใช้ขนาดและตำแหน่งช่วยให้สมดุล</li></ul>
+              <p><b>ความรู้สึก</b> มั่นคง แข็งแรง เป็นระเบียบ สมดุล</p>
+              <p><b>การนำไปใช้</b> ภาพหมู่ ภาพอาหาร ภาพสิ่งของ และการวาดภาพหุ่นนิ่ง</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-radial">
+          <summary><span class="acc-title">13. แบบรัศมี <em>Radial</em></span><span class="acc-hint">กระจายจากจุดศูนย์กลาง</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><g class="s1" style="stroke-width:2"><line x1="60" y1="40" x2="60" y2="8"/><line x1="60" y1="40" x2="88" y2="18"/><line x1="60" y1="40" x2="96" y2="44"/><line x1="60" y1="40" x2="82" y2="70"/><line x1="60" y1="40" x2="48" y2="72"/><line x1="60" y1="40" x2="24" y2="58"/><line x1="60" y1="40" x2="22" y2="28"/><line x1="60" y1="40" x2="38" y2="10"/></g><circle class="f1" cx="60" cy="40" r="8"/></svg>
+            <div>
+              <p>จัดองค์ประกอบให้กระจายออกจากจุดศูนย์กลาง หรือหันเข้าหาจุดศูนย์กลาง เป็นวงกลมหรือแผ่ออกไปรอบ ๆ</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>มีจุดศูนย์กลางเป็นหลัก</li><li>องค์ประกอบกระจายออกไปรอบจุดศูนย์กลาง</li><li>ใช้เส้น รูปร่าง หรือวัตถุซ้ำกันได้</li><li>องค์ประกอบรอบ ๆ สัมพันธ์กัน</li></ul>
+              <p><b>ความรู้สึก</b> สมดุล เป็นระเบียบ หมุนวน จุดศูนย์กลางเด่น</p>
+              <p><b>การนำไปใช้</b> ลายแมนดาลา ภาพดอกไม้ ภาพสถาปัตยกรรม และงานกราฟิกที่อยากเน้นจุดศูนย์กลาง</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="c-flow">
+          <summary><span class="acc-title">14. ทิศทางสายตา <em>Visual Flow</em></span><span class="acc-hint">กำหนดลำดับการมอง</span></summary>
+          <div class="acc-body comp-body">
+            <svg class="comp-diagram" viewBox="0 0 120 80" aria-hidden="true"><rect class="frame" x="1" y="1" width="118" height="78" rx="6"/><path class="flow-path" d="M22 18 H96 L24 62 H98"/><circle class="f1" cx="22" cy="18" r="9"/><circle class="f2" cx="96" cy="18" r="7"/><circle class="f3" cx="24" cy="62" r="6"/><circle class="f4" cx="98" cy="62" r="5"/><g class="svg-num"><text x="22" y="21.5">1</text><text x="96" y="21">2</text><text x="24" y="65">3</text><text x="98" y="64.5">4</text></g></svg>
+            <div>
+              <p>จัดองค์ประกอบให้สายตาผู้ชมเคลื่อนไปตามลำดับที่ผู้ออกแบบวางไว้ โดยใช้ตำแหน่ง ขนาด สี รูปร่าง และเส้นนำสายตาช่วยคุมการมอง</p>
+              <h4>ลักษณะสำคัญ</h4>
+              <ul><li>กำหนดจุดเริ่มต้นของการมอง</li><li>จัดลำดับองค์ประกอบให้สัมพันธ์กัน</li><li>ใช้ขนาดและสีช่วยสร้างลำดับการมอง</li><li>ใช้เส้นหรือทิศทางของวัตถุเชื่อมแต่ละส่วน</li></ul>
+              <p><b>ความรู้สึก</b> ต่อเนื่อง เป็นระบบ เข้าใจง่าย</p>
+              <p><b>การนำไปใช้</b> อินโฟกราฟิก เว็บไซต์ นิตยสาร โปสเตอร์ และสื่อประชาสัมพันธ์</p>
+              <p class="tip">💡 คนส่วนใหญ่อ่านจากซ้ายไปขวา บนลงล่าง เป็นรูปตัว Z หรือตัว F จึงควรวางสิ่งสำคัญที่สุดไว้มุมซ้ายบน</p>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <h3 class="table-title">สรุปรูปแบบการจัดองค์ประกอบภาพ</h3>
+      <div class="table-wrap">
+        <table class="sum-table">
+          <thead><tr><th>ลำดับ</th><th>รูปแบบ</th><th>จุดเด่น</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>สมมาตร</td><td>สองด้านสมดุลกัน</td></tr>
+            <tr><td>2</td><td>อสมมาตร</td><td>ต่างกันแต่ยังสมดุล</td></tr>
+            <tr><td>3</td><td>จุดศูนย์กลาง</td><td>เน้นวัตถุตรงกลาง</td></tr>
+            <tr><td>4</td><td>กฎสามส่วน</td><td>วางจุดสนใจตามจุดตัด</td></tr>
+            <tr><td>5</td><td>เส้นนำสายตา</td><td>นำสายตาไปยังจุดสำคัญ</td></tr>
+            <tr><td>6</td><td>เส้นทแยงมุม</td><td>สร้างความเคลื่อนไหว</td></tr>
+            <tr><td>7</td><td>กรอบภาพ</td><td>ใช้กรอบเน้นวัตถุ</td></tr>
+            <tr><td>8</td><td>พื้นที่ว่าง</td><td>เน้นวัตถุด้วยพื้นที่โล่ง</td></tr>
+            <tr><td>9</td><td>ทัศนมิติ</td><td>สร้างความลึกและระยะ</td></tr>
+            <tr><td>10</td><td>เติมเต็มกรอบภาพ</td><td>เน้นวัตถุให้เต็มพื้นที่</td></tr>
+            <tr><td>11</td><td>ลวดลายซ้ำ</td><td>สร้างรูปแบบต่อเนื่อง</td></tr>
+            <tr><td>12</td><td>สามเหลี่ยม</td><td>สร้างโครงสร้างที่มั่นคง</td></tr>
+            <tr><td>13</td><td>รัศมี</td><td>กระจายจากจุดศูนย์กลาง</td></tr>
+            <tr><td>14</td><td>ทิศทางสายตา</td><td>กำหนดลำดับการมอง</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="summary-box">
+        <h3>บทสรุป</h3>
+        <p>การจัดองค์ประกอบภาพเป็นขั้นตอนสำคัญของงานศิลปะและงานออกแบบ ต้องเข้าใจเรื่องตำแหน่ง ขนาด รูปร่าง สี เส้น แสงเงา และพื้นที่ว่าง แล้วนำมาจัดให้สมดุลและสัมพันธ์กัน</p>
+        <p>เมื่อเลือกรูปแบบการจัดที่เหมาะกับงาน ผลงานจะเด่น สวย มีมิติ และเล่าเรื่องได้ชัดเจน ใช้ได้ทั้งกับภาพถ่าย ภาพประกอบ โปสเตอร์ เว็บไซต์ และสื่อกราฟิกทุกประเภท</p>
+      </div>
+    </section>
+
+    <!-- ============ 6) ตัวอักษร ============ -->
+    <section class="guide-section" id="typography">
+      <header class="section-head">
+        <span class="section-num">6</span>
+        <div>
+          <h2>ตัวอักษร <small>Typography</small></h2>
+          <p class="lead">ตัวอักษรเป็นองค์ประกอบสำคัญของงานกราฟิก ใช้ส่งข้อมูล ความคิด และความรู้สึกไปถึงผู้อ่าน นอกจากทำให้อ่านเข้าใจแล้ว ยังช่วยสร้างความสวยงาม บุคลิก และเอกลักษณ์ให้งานด้วย</p>
+        </div>
+      </header>
+
+      <div class="acc-list">
+        <details class="acc" id="t-meaning">
+          <summary><span class="acc-title">1. ความหมายของตัวอักษร</span><span class="acc-hint">มากกว่าแค่ข้อความ</span></summary>
+          <div class="acc-body">
+            <p>ตัวอักษรคือสัญลักษณ์ที่ใช้แทนเสียง คำ และข้อความ เพื่อสื่อความหมาย ในงานกราฟิกเราปรับแต่งและจัดวางตัวอักษรให้สวยและน่าสนใจได้ ตัวอักษรจึงเป็นทั้ง "ข้อมูล" และ "ภาพ" ไปพร้อมกัน</p>
+          </div>
+        </details>
+
+        <details class="acc" id="t-types">
+          <summary><span class="acc-title">2. ประเภทของตัวอักษร</span><span class="acc-hint">Serif · Sans · Script · Display · Mono</span></summary>
+          <div class="acc-body">
+            <div class="font-samples">
+              <div class="font-sample"><span class="fs-text" style="font-family:'Noto Serif Thai',Georgia,serif">Aa กขค</span><b>มีเชิง (Serif)</b><small>ปลายเส้นมีขายื่นออกมา ดูคลาสสิก น่าเชื่อถือ เป็นทางการ</small></div>
+              <div class="font-sample"><span class="fs-text" style="font-family:'Prompt',sans-serif">Aa กขค</span><b>ไม่มีเชิง (Sans Serif)</b><small>เรียบง่าย ทันสมัย อ่านง่าย</small></div>
+              <div class="font-sample"><span class="fs-text" style="font-family:'Charm',cursive">Aa กขค</span><b>ลายมือ (Script)</b><small>คล้ายเขียนด้วยมือ อ่อนโยน เป็นกันเอง มีเอกลักษณ์</small></div>
+              <div class="font-sample"><span class="fs-text" style="font-family:'Chonburi',serif">Aa กขค</span><b>ตกแต่ง (Display)</b><small>โดดเด่น สร้างสรรค์ เหมาะกับหัวข้อหรือโปสเตอร์</small></div>
+              <div class="font-sample"><span class="fs-text" style="font-family:ui-monospace,Consolas,monospace">Aa 0123</span><b>โมโนสเปซ (Monospace)</b><small>ทุกตัวกว้างเท่ากัน นิยมในงานเทคโนโลยีและโค้ดโปรแกรม</small></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="t-anatomy">
+          <summary><span class="acc-title">3. องค์ประกอบพื้นฐานของตัวอักษร</span><span class="acc-hint">กายวิภาคของตัวอักษร</span></summary>
+          <div class="acc-body">
+            <div class="demo">
+              <svg viewBox="0 0 340 130" aria-hidden="true" class="anatomy">
+                <line x1="10" y1="44" x2="330" y2="44" class="a-line"/><line x1="10" y1="61" x2="330" y2="61" class="a-line"/>
+                <line x1="10" y1="96" x2="330" y2="96" class="a-base"/><line x1="10" y1="112" x2="330" y2="112" class="a-line"/>
+                <text x="40" y="96" class="a-text">Hbgo</text>
+                <text x="252" y="40" class="a-label">Ascender</text><text x="252" y="57" class="a-label">x-height</text>
+                <text x="252" y="92" class="a-label a-label-strong">Baseline</text><text x="252" y="125" class="a-label">Descender</text>
+              </svg>
+              <p class="demo-cap">เส้นฐาน (Baseline) คือแนวที่ตัวอักษรทุกตัววางเรียงอยู่</p>
+            </div>
+            <ul>
+              <li><b>เส้นหลัก (Stem)</b> เส้นโครงสร้างหลักของตัวอักษร</li>
+              <li><b>เส้นขวาง (Crossbar)</b> เส้นที่พาดเชื่อมส่วนต่าง ๆ เช่น ขีดกลางของ H</li>
+              <li><b>ส่วนโค้ง (Bowl)</b> ส่วนโค้งที่สร้างรูปร่าง เช่น ส่วนกลมของ b</li>
+              <li><b>ช่องว่างภายใน (Counter)</b> พื้นที่ว่างข้างในตัวอักษร เช่น ช่องใน o</li>
+              <li><b>ส่วนยื่นด้านบน (Ascender)</b> ส่วนที่สูงเกินตัวอักษรปกติ เช่น หางของ b</li>
+              <li><b>ส่วนยื่นด้านล่าง (Descender)</b> ส่วนที่ต่ำกว่าเส้นฐาน เช่น หางของ g</li>
+              <li><b>เส้นฐาน (Baseline)</b> แนวที่ตัวอักษรวางเรียงอยู่</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc" id="t-size">
+          <summary><span class="acc-title">4. ขนาดของตัวอักษร <em>Font Size</em></span><span class="acc-hint">ใหญ่ กลาง เล็ก</span></summary>
+          <div class="acc-body">
+            <div class="hierarchy-demo" aria-hidden="true">
+              <span class="h1">หัวข้อหลัก ตัวใหญ่</span>
+              <span class="h2">หัวข้อรอง ขนาดกลาง</span>
+              <span class="h3">เนื้อหาและรายละเอียด ขนาดเล็ก อ่านสบายตา</span>
+            </div>
+            <p>ขนาดตัวอักษรคือความใหญ่-เล็กของข้อความ ตัวใหญ่เหมาะกับหัวข้อหลัก ขนาดกลางเหมาะกับหัวข้อรอง และตัวเล็กเหมาะกับเนื้อหาหรือรายละเอียด</p>
+          </div>
+        </details>
+
+        <details class="acc" id="t-weight">
+          <summary><span class="acc-title">5. น้ำหนักของตัวอักษร <em>Font Weight</em></span><span class="acc-hint">บางไปจนถึงหนา</span></summary>
+          <div class="acc-body">
+            <div class="weights" aria-hidden="true">
+              <span style="font-weight:100">Thin</span><span style="font-weight:300">Light</span><span style="font-weight:400">Regular</span><span style="font-weight:500">Medium</span><span style="font-weight:700">Bold</span><span style="font-weight:900">Black</span>
+            </div>
+            <p>น้ำหนักคือความหนา-บางของเส้นตัวอักษร เช่น Thin, Light, Regular, Medium, Bold และ Black เลือกน้ำหนักให้เหมาะจะช่วยสร้างจุดเด่นและทำให้อ่านง่าย</p>
+          </div>
+        </details>
+
+        <details class="acc" id="t-spacing">
+          <summary><span class="acc-title">6. ระยะห่างของตัวอักษร</span><span class="acc-hint">Kerning · Tracking · Leading</span></summary>
+          <div class="acc-body">
+            <div class="spacing-demo" aria-hidden="true">
+              <div><span class="sp-k1">A V A</span><span class="sp-k2">AVA</span><small>Kerning</small></div>
+              <div><span class="sp-t1">DESIGN</span><span class="sp-t2">DESIGN</span><small>Tracking</small></div>
+              <div><span class="sp-l">บรรทัดแรก<br>บรรทัดสอง</span><small>Leading</small></div>
+            </div>
+            <ul>
+              <li><b>Kerning</b> ปรับระยะห่างระหว่างตัวอักษรทีละคู่</li>
+              <li><b>Tracking</b> ปรับระยะห่างของตัวอักษรทั้งข้อความพร้อมกัน</li>
+              <li><b>Leading</b> ระยะห่างระหว่างบรรทัด</li>
+            </ul>
+            <p class="tip">💡 ภาษาไทยมีสระบน-ล่างและวรรณยุกต์ ควรเว้นระยะบรรทัด (Leading) มากกว่าภาษาอังกฤษเล็กน้อย ไม่อย่างนั้นสระจะชนกัน</p>
+          </div>
+        </details>
+
+        <details class="acc" id="t-align">
+          <summary><span class="acc-title">7. การจัดแนวตัวอักษร <em>Text Alignment</em></span><span class="acc-hint">ซ้าย กลาง ขวา เต็มแนว</span></summary>
+          <div class="acc-body">
+            <div class="align-demo" aria-hidden="true">
+              <div class="al al-left"><i></i><i></i><i></i><small>ชิดซ้าย</small></div>
+              <div class="al al-center"><i></i><i></i><i></i><small>กึ่งกลาง</small></div>
+              <div class="al al-right"><i></i><i></i><i></i><small>ชิดขวา</small></div>
+              <div class="al al-justify"><i></i><i></i><i></i><small>เต็มแนว</small></div>
+            </div>
+            <ul>
+              <li><b>ชิดซ้าย</b> เหมาะกับเนื้อหาและบทความทั่วไป อ่านง่ายที่สุด</li>
+              <li><b>กึ่งกลาง</b> เหมาะกับหัวข้อและข้อความที่ต้องการเน้น</li>
+              <li><b>ชิดขวา</b> ใช้สร้างรูปแบบการจัดวางเฉพาะ</li>
+              <li><b>เต็มแนว</b> ชิดทั้งสองด้าน เหมาะกับเอกสารและหนังสือบางประเภท</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc" id="t-hierarchy">
+          <summary><span class="acc-title">8. ลำดับความสำคัญของตัวอักษร <em>Typography Hierarchy</em></span><span class="acc-hint">หัวข้อ → เนื้อหา</span></summary>
+          <div class="acc-body">
+            <p>จัดข้อความตามความสำคัญ แบ่งเป็นหัวข้อหลัก หัวข้อรอง เนื้อหา และข้อความประกอบ ผู้อ่านจะเข้าใจได้ง่ายและเป็นระบบ โดยใช้ขนาด น้ำหนัก สี และระยะห่างที่ต่างกันเป็นตัวแบ่งระดับ</p>
+          </div>
+        </details>
+
+        <details class="acc" id="t-choose">
+          <summary><span class="acc-title">9. การเลือกใช้ตัวอักษร</span><span class="acc-hint">เหมาะกับงาน อ่านง่าย</span></summary>
+          <div class="acc-body">
+            <p>เลือกแบบตัวอักษรให้เข้ากับเนื้อหา กลุ่มเป้าหมาย และลักษณะงาน โดยคิดถึงความสวย ความชัด และความอ่านง่าย ไม่ควรใช้หลายแบบเกินไป</p>
+            <p class="tip">💡 งานหนึ่งชิ้นใช้ฟอนต์ <b>ไม่เกิน 2–3 แบบ</b> ก็พอ เช่น แบบหนึ่งสำหรับหัวข้อ อีกแบบสำหรับเนื้อหา</p>
+          </div>
+        </details>
+
+        <details class="acc" id="t-psychology">
+          <summary><span class="acc-title">10. จิตวิทยาของตัวอักษร</span><span class="acc-hint">ฟอนต์ก็มีอารมณ์</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li><b style="font-weight:800">ตัวหนา</b> แข็งแรง โดดเด่น</li>
+              <li><b style="font-weight:300">ตัวบาง</b> อ่อนโยน หรูหรา</li>
+              <li><b style="font-family:'Noto Serif Thai',Georgia,serif">ตัวมีเชิง</b> น่าเชื่อถือ</li>
+              <li><b>ตัวไม่มีเชิง</b> ทันสมัย</li>
+              <li><b style="font-family:'Charm',cursive;font-size:1.15em">ตัวลายมือ</b> เป็นกันเอง</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc" id="t-usage">
+          <summary><span class="acc-title">11. การใช้ตัวอักษรในงานกราฟิก</span><span class="acc-hint">โปสเตอร์ โลโก้ เว็บ ฯลฯ</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li><b>โปสเตอร์</b> แสดงหัวข้อและข้อความประชาสัมพันธ์</li>
+              <li><b>โลโก้</b> สร้างชื่อและเอกลักษณ์ของแบรนด์</li>
+              <li><b>หนังสือและนิตยสาร</b> จัดเนื้อหาให้อ่านง่าย</li>
+              <li><b>โฆษณา</b> ดึงดูดความสนใจของผู้ชม</li>
+              <li><b>เว็บไซต์และแอปพลิเคชัน</b> แสดงข้อมูลและเมนูต่าง ๆ</li>
+              <li><b>บรรจุภัณฑ์</b> แสดงชื่อสินค้าและรายละเอียด</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc" id="t-good">
+          <summary><span class="acc-title">12. หลักการใช้ตัวอักษรที่ดี</span><span class="acc-hint">เช็กลิสต์ก่อนส่งงาน</span></summary>
+          <div class="acc-body">
+            <ul class="check-list">
+              <li>อ่านง่ายและมองเห็นชัด</li>
+              <li>เลือกรูปแบบให้เข้ากับเนื้อหา</li>
+              <li>จัดระยะห่างให้เป็นระเบียบ</li>
+              <li>ใช้รูปแบบตัวอักษรอย่างสม่ำเสมอ</li>
+              <li>สร้างความต่างเพื่อเน้นข้อความสำคัญ</li>
+              <li>ไม่ตกแต่งจนอ่านยาก</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc" id="t-caution">
+          <summary><span class="acc-title">13. ข้อควรระวังในการใช้ตัวอักษร</span><span class="acc-hint">พลาดบ่อยในมือใหม่</span></summary>
+          <div class="acc-body">
+            <ul class="cross-list">
+              <li>ใช้แบบตัวอักษรมากเกินไป</li>
+              <li>ใช้ตัวเล็กจนอ่านยาก</li>
+              <li>สีตัวอักษรกลืนกับพื้นหลัง (ควรเลือกสีที่ตัดกัน)</li>
+              <li>สะกดคำผิด (ตรวจทานก่อนทุกครั้ง)</li>
+              <li>ใช้ฟอนต์โดยไม่ดูลิขสิทธิ์ (บางฟอนต์ห้ามใช้เชิงพาณิชย์)</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <div class="summary-box">
+        <h3>สรุป</h3>
+        <p>ตัวอักษรเป็นองค์ประกอบสำคัญของงานกราฟิก มีหน้าที่ทั้งสื่อสารและสร้างความสวยงาม ถ้าเลือกรูปแบบ ขนาด น้ำหนัก ระยะห่าง และการจัดวางได้เหมาะสม งานจะเป็นระเบียบ อ่านง่าย และสื่อสารได้อย่างมีประสิทธิภาพ</p>
+      </div>
+    </section>
+
+    <!-- ============ 7) เครื่องมือสำหรับมือใหม่ ============ -->
+    <section class="guide-section" id="tools">
+      <header class="section-head">
+        <span class="section-num">7</span>
+        <div>
+          <h2>เครื่องมือสำหรับมือใหม่ <small>Tools for Beginners</small></h2>
+          <p class="lead">ไม่ต้องมีอุปกรณ์แพงก็เริ่มได้ เครื่องมือที่ดีที่สุดคือเครื่องมือที่เราใช้บ่อยจนคล่อง เลือกจากสิ่งที่มีอยู่ก่อน แล้วค่อยขยับเมื่อรู้ว่าตัวเองชอบงานแบบไหน</p>
+        </div>
+      </header>
+
+      <div class="acc-list">
+        <details class="acc" id="tool-traditional">
+          <summary><span class="acc-title">✏️ อุปกรณ์วาดมือ (Traditional)</span><span class="acc-hint">กระดาษ ดินสอ สี</span></summary>
+          <div class="acc-body">
+            <p>การวาดบนกระดาษช่วยฝึกมือและสายตาได้ดีที่สุด และใช้งบน้อย</p>
+            <ul>
+              <li><b>ดินสอ</b> HB สำหรับร่าง 2B–6B สำหรับลงน้ำหนัก (เลขยิ่งมากยิ่งเข้มและนุ่ม)</li>
+              <li><b>ยางลบ</b> ยางลบธรรมดา และยางลบก้อนนุ่ม (Kneaded Eraser) ที่ใช้ซับให้น้ำหนักอ่อนลงได้</li>
+              <li><b>สมุดสเก็ตช์</b> เล่มเล็กพกง่าย วาดได้ทุกวัน</li>
+              <li><b>สีไม้ / สีน้ำ / สีโปสเตอร์</b> เลือกชุดเล็กก่อนได้ เพราะแม่สีไม่กี่สีก็ผสมได้หลายสี</li>
+              <li><b>ปากกาตัดเส้น</b> หัวหลายขนาด เช่น 0.1 / 0.3 / 0.5 ใช้ฝึกน้ำหนักเส้น</li>
+            </ul>
+            <p class="tip">💡 อยากลงงานวาดมือในเว็บนี้ ถ่ายรูปใต้แสงธรรมชาติ ไม่มีเงาบัง แล้วครอปให้ตรง ภาพจะสวยขึ้นมาก</p>
+          </div>
+        </details>
+
+        <details class="acc" id="tool-drawing-apps">
+          <summary><span class="acc-title">🎨 โปรแกรมวาดภาพดิจิทัล</span><span class="acc-hint">วาดบนคอม แท็บเล็ต มือถือ</span></summary>
+          <div class="acc-body">
+            <div class="tool-grid">
+              <div class="tool"><b>ibisPaint X</b><span class="tool-tag free">ฟรี</span><small>มือถือ/แท็บเล็ต แปรงเยอะ มีคลิปสอนในแอป เหมาะกับมือใหม่มาก</small></div>
+              <div class="tool"><b>Krita</b><span class="tool-tag free">ฟรี</span><small>คอมพิวเตอร์ (Windows/Mac/Linux) โปรแกรมวาดภาพแบบโอเพนซอร์ส ความสามารถระดับมืออาชีพ</small></div>
+              <div class="tool"><b>Procreate</b><span class="tool-tag paid">ซื้อครั้งเดียว</span><small>iPad ใช้ง่าย ลื่นไหล นิยมมากในหมู่นักวาด</small></div>
+              <div class="tool"><b>Clip Studio Paint</b><span class="tool-tag paid">เสียเงิน (มีทดลองใช้)</span><small>เด่นเรื่องการลงเส้นและวาดการ์ตูน มังงะ</small></div>
+            </div>
+            <p class="tip">💡 ไม่มีเมาส์ปากกาก็เริ่มได้ ใช้นิ้วหรือปากกาสไตลัสราคาถูกบนมือถือฝึกก่อน ถ้าชอบจริงค่อยซื้อเมาส์ปากกา (Pen Tablet) รุ่นเริ่มต้น</p>
+          </div>
+        </details>
+
+        <details class="acc" id="tool-design-apps">
+          <summary><span class="acc-title">🖥️ โปรแกรมออกแบบกราฟิก</span><span class="acc-hint">โปสเตอร์ โลโก้ แต่งภาพ</span></summary>
+          <div class="acc-body">
+            <div class="tool-grid">
+              <div class="tool"><b>Canva</b><span class="tool-tag free">มีแบบฟรี</span><small>ทำโปสเตอร์ สไลด์ โพสต์โซเชียลจากเทมเพลต ใช้ง่ายที่สุด</small></div>
+              <div class="tool"><b>Figma</b><span class="tool-tag free">มีแบบฟรี</span><small>ออกแบบหน้าเว็บ แอป และงานกราฟิก ทำงานบนเว็บเบราว์เซอร์</small></div>
+              <div class="tool"><b>Photopea</b><span class="tool-tag free">ฟรี</span><small>แต่งภาพบนเว็บ หน้าตาคล้าย Photoshop เปิดไฟล์ .psd ได้</small></div>
+              <div class="tool"><b>GIMP</b><span class="tool-tag free">ฟรี</span><small>โปรแกรมแต่งภาพบนคอมพิวเตอร์</small></div>
+              <div class="tool"><b>Inkscape</b><span class="tool-tag free">ฟรี</span><small>งานเวกเตอร์ เช่น โลโก้ ไอคอน ขยายเท่าไรก็ไม่แตก</small></div>
+              <div class="tool"><b>Adobe Photoshop / Illustrator</b><span class="tool-tag paid">เสียเงิน (มีราคานักเรียน)</span><small>มาตรฐานงานมืออาชีพ เหมาะเมื่อพื้นฐานแน่นแล้ว</small></div>
+            </div>
+            <p><b>ภาพแบบพิกเซล (Raster)</b> เช่น ภาพถ่ายและภาพวาด ถ้าขยายมากจะแตก ส่วน <b>ภาพเวกเตอร์ (Vector)</b> เช่น โลโก้ ขยายเท่าไรก็คมชัด เลือกโปรแกรมให้ตรงกับงาน</p>
+          </div>
+        </details>
+
+        <details class="acc" id="tool-color">
+          <summary><span class="acc-title">🌈 เครื่องมือช่วยเลือกสี</span><span class="acc-hint">หาชุดสีที่เข้ากัน</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li><b>Adobe Color</b> หมุนวงล้อสีเลือกแบบคู่ตรงข้าม ข้างเคียง สามเหลี่ยม ได้ทันที (ใช้ความรู้จากหัวข้อที่ 3 ได้เลย)</li>
+              <li><b>Coolors</b> สุ่มชุดสีสวย ๆ กดล็อกสีที่ชอบแล้วสุ่มต่อได้</li>
+              <li><b>ดูดสีจากภาพ</b> ตอนโพสต์ผลงานในเว็บนี้ ระบบจะดึงจานสีจากภาพให้อัตโนมัติ ลองใช้เป็นตัวช่วยเขียนส่วน "การใช้สี" ได้</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc" id="tool-fonts">
+          <summary><span class="acc-title">🔤 แหล่งฟอนต์</span><span class="acc-hint">ฟอนต์ไทยฟรี</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li><b>Google Fonts</b> ฟอนต์ฟรีใช้ได้ทั้งงานส่วนตัวและงานเชิงพาณิชย์ มีฟอนต์ไทยหลายแบบ เช่น Prompt (ฟอนต์ของเว็บนี้), Kanit, Sarabun, Mitr, Noto Sans Thai</li>
+              <li><b>ฟอนต์แห่งชาติ (SIPA)</b> เช่น TH Sarabun New ใช้ในเอกสารราชการและงานทั่วไปได้ฟรี</li>
+              <li><b>เว็บรวมฟอนต์ไทย</b> มีให้ดาวน์โหลดเยอะ แต่ต้อง <u>อ่านเงื่อนไขลิขสิทธิ์</u> ทุกครั้ง บางฟอนต์ใช้ฟรีเฉพาะงานส่วนตัว</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc" id="tool-inspiration">
+          <summary><span class="acc-title">💡 แหล่งหาแรงบันดาลใจ</span><span class="acc-hint">ดูงานเยอะ ตาจะดีขึ้น</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li><b>Pinterest</b> รวมภาพอ้างอิงทุกแนว เก็บเป็นบอร์ดของตัวเองได้</li>
+              <li><b>Behance / Dribbble</b> ผลงานกราฟิกดีไซน์และ UI ของนักออกแบบทั่วโลก</li>
+              <li><b>ArtStation</b> งานวาดดิจิทัล คอนเซ็ปต์อาร์ต และงาน 3D</li>
+              <li><b>Graphic Studio</b> ดูผลงานเพื่อน ๆ ในเว็บนี้ แล้วอ่านคำอธิบายว่าเขาคิดอย่างไร</li>
+            </ul>
+            <p class="tip">⚠️ ดูงานคนอื่นเพื่อ "เรียนรู้วิธีคิด" ได้ แต่อย่าลอกงานแล้วอ้างว่าเป็นของตัวเอง ถ้าใช้ภาพอ้างอิงควรบอกที่มาเสมอ</p>
+          </div>
+        </details>
+
+        <details class="acc" id="tool-practice">
+          <summary><span class="acc-title">🗓️ เริ่มฝึกยังไงดี</span><span class="acc-hint">แผนฝึก 4 สัปดาห์</span></summary>
+          <div class="acc-body">
+            <ol class="steps">
+              <li><b>สัปดาห์ที่ 1 : เส้นและรูปทรง</b> ฝึกลากเส้นทั้ง 8 แบบ วาดกล่อง ทรงกลม ทรงกระบอก ให้มือนิ่ง</li>
+              <li><b>สัปดาห์ที่ 2 : น้ำหนักและแสงเงา</b> วาดของในบ้าน 1 ชิ้นต่อวัน ลงน้ำหนัก 3 ระดับ (อ่อน กลาง เข้ม)</li>
+              <li><b>สัปดาห์ที่ 3 : สี</b> ลองวาดภาพเดิมด้วยชุดสีต่างกัน เช่น โทนร้อน โทนเย็น สีเอกรงค์</li>
+              <li><b>สัปดาห์ที่ 4 : จัดองค์ประกอบ</b> ทำงาน 1 ชิ้นโดยเลือกใช้การจัดภาพ 1 แบบจากหัวข้อที่ 5 แล้วโพสต์ลงเว็บพร้อมเล่าแนวคิด</li>
+            </ol>
+            <p class="key"><b>เคล็ดลับ</b> วาดวันละนิดแต่ทำทุกวัน ดีกว่าวาดนาน ๆ แค่สัปดาห์ละครั้ง และเก็บงานเก่าไว้เทียบ จะเห็นพัฒนาการของตัวเองชัดเจน</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ 8) เล่าผลงานของตัวเองยังไง ============ -->
+    <section class="guide-section" id="storytelling">
+      <header class="section-head">
+        <span class="section-num">8</span>
+        <div>
+          <h2>เล่าผลงานของตัวเองยังไง <small>Describe Your Work</small></h2>
+          <p class="lead">งานที่มีคำอธิบายดี ๆ จะน่าสนใจขึ้นหลายเท่า เพราะคนดูได้เห็นทั้ง "ภาพ" และ "ความคิด" ของเรา หัวข้อนี้สอนวิธีเขียนคำอธิบายให้ตรงกับช่องในหน้าโพสต์ผลงานของเว็บนี้</p>
+        </div>
+      </header>
+
+      <div class="acc-list">
+        <details class="acc" id="story-why">
+          <summary><span class="acc-title">ทำไมต้องเล่าผลงาน</span><span class="acc-hint">ภาพบอกได้ไม่หมด</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li>ช่วยให้คนดูเข้าใจสิ่งที่เราตั้งใจสื่อ ไม่ต้องเดาเอง</li>
+              <li>ได้คอมเมนต์ที่ตรงจุดขึ้น เพราะคนรู้ว่าเราอยากได้อะไรจากงาน</li>
+              <li>ฝึกคิดอย่างเป็นระบบ ซึ่งสำคัญมากเวลานำเสนองานหรือทำพอร์ตโฟลิโอ</li>
+              <li>เพื่อน ๆ มือใหม่ได้เรียนรู้จากวิธีคิดของเรา</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc" id="story-fields">
+          <summary><span class="acc-title">เขียนแต่ละช่องยังไง</span><span class="acc-hint">5 ช่องในหน้าโพสต์</span></summary>
+          <div class="acc-body">
+            <dl class="prop-list">
+              <dt>💭 แนวคิด (Concept)</dt>
+              <dd>งานนี้เกี่ยวกับอะไร ได้แรงบันดาลใจจากไหน อยากให้คนดูรู้สึกอย่างไร <span class="muted">(ช่องนี้สำคัญที่สุด)</span></dd>
+              <dt>🎨 การใช้สี</dt>
+              <dd>ใช้โทนสีอะไร (ร้อน เย็น คู่ตรงข้าม เอกรงค์ ฯลฯ) และเลือกเพราะอะไร สีช่วยสื่ออารมณ์ของงานอย่างไร</dd>
+              <dt>✒️ รูปแบบของเส้น</dt>
+              <dd>ใช้เส้นแบบไหน หนา บาง โค้ง เฉียง หรือไม่ตัดเส้นเลย และให้ความรู้สึกอย่างไร</dd>
+              <dt>🛠️ เทคนิค / โปรแกรม</dt>
+              <dd>วาดด้วยอะไร เช่น สีน้ำบนกระดาษ 300 แกรม หรือ Krita + เมาส์ปากกา ใช้เวลานานเท่าไร มีขั้นตอนพิเศษไหม</dd>
+              <dt>📝 รายละเอียดอื่น ๆ</dt>
+              <dd>ปัญหาที่เจอและวิธีแก้ สิ่งที่ได้เรียนรู้ จุดที่อยากให้ช่วยติชม หรือเครดิตภาพอ้างอิง</dd>
+            </dl>
+          </div>
+        </details>
+
+        <details class="acc" id="story-template">
+          <summary><span class="acc-title">แม่แบบสำเร็จรูป</span><span class="acc-hint">เติมคำในช่องว่าง</span></summary>
+          <div class="acc-body">
+            <div class="template-box">
+              <p><b>แนวคิด :</b> งานนี้ได้แรงบันดาลใจจาก <u>(สิ่งที่เห็น / ประสบการณ์)</u> อยากสื่อถึง <u>(เรื่อง / อารมณ์)</u> ให้คนดูรู้สึก <u>(ความรู้สึก)</u></p>
+              <p><b>การใช้สี :</b> ใช้สีโทน <u>(ร้อน / เย็น / …)</u> เป็นหลัก เพราะ <u>(เหตุผล)</u> และใช้สี <u>(สีเน้น)</u> ตรง <u>(จุดเด่น)</u> เพื่อดึงสายตา</p>
+              <p><b>รูปแบบของเส้น :</b> ใช้เส้น <u>(แบบไหน)</u> เพื่อให้รู้สึก <u>(ความรู้สึก)</u></p>
+              <p><b>เทคนิค / โปรแกรม :</b> ทำด้วย <u>(อุปกรณ์ / โปรแกรม)</u> ใช้เวลาประมาณ <u>(เวลา)</u></p>
+              <p><b>อื่น ๆ :</b> ส่วนที่ยากที่สุดคือ <u>(…)</u> แก้โดย <u>(…)</u> อยากให้ช่วยติชมเรื่อง <u>(…)</u></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="story-example">
+          <summary><span class="acc-title">ตัวอย่างการเล่าผลงาน</span><span class="acc-hint">ภาพ "เมืองหลังฝน"</span></summary>
+          <div class="acc-body">
+            <div class="example-post">
+              <h4>เมืองหลังฝน</h4>
+              <p><b>แนวคิด</b> ตอนเย็นหลังฝนหยุด ถนนหน้าบ้านสะท้อนแสงไฟร้านค้าสวยมาก เลยอยากเก็บความรู้สึกเหงา ๆ แต่อบอุ่นของช่วงเวลานั้นไว้</p>
+              <p><b>การใช้สี</b> พื้นหลังใช้สีน้ำเงินม่วง (โทนเย็น) ให้รู้สึกเหงาและเปียกชื้น แล้วใช้สีส้มเหลืองของไฟร้านเป็นสีคู่ตรงข้าม ให้ร้านค้ากลายเป็นจุดเด่นของภาพ</p>
+              <p><b>รูปแบบของเส้น</b> ตึกใช้เส้นตรงแนวตั้งให้ดูสูงและมั่นคง ส่วนเงาสะท้อนบนถนนใช้เส้นคลื่นบาง ๆ ให้ดูเหมือนน้ำ</p>
+              <p><b>เทคนิค / โปรแกรม</b> Krita + เมาส์ปากกา ใช้แปรงสีน้ำ ใช้เวลาประมาณ 6 ชั่วโมง จัดภาพแบบเส้นนำสายตา ให้ถนนพาสายตาไปที่ร้าน</p>
+              <p><b>อื่น ๆ</b> ส่วนที่ยากคือเงาสะท้อน ลองหลายรอบกว่าจะดูเหมือนพื้นเปียก อยากให้ช่วยติชมเรื่องแสงไฟว่าดูสมจริงหรือยัง</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="story-tips">
+          <summary><span class="acc-title">เคล็ดลับและข้อควรเลี่ยง</span><span class="acc-hint">เขียนให้น่าอ่าน</span></summary>
+          <div class="acc-body">
+            <div class="two-col">
+              <div>
+                <h4>ควรทำ ✅</h4>
+                <ul class="check-list">
+                  <li>เขียนสั้น ๆ ช่องละ 2–4 ประโยค</li>
+                  <li>ใช้ศัพท์ที่เรียนจากหน้านี้ เช่น สีคู่ตรงข้าม กฎสามส่วน</li>
+                  <li>บอกเหตุผลว่า "ทำไม" เลือกแบบนั้น</li>
+                  <li>ตั้งชื่อผลงานให้น่าสนใจ</li>
+                  <li>ให้เครดิตภาพอ้างอิงหรือแรงบันดาลใจ</li>
+                </ul>
+              </div>
+              <div>
+                <h4>ควรเลี่ยง ❌</h4>
+                <ul class="cross-list">
+                  <li>เขียนแค่ "วาดเล่น ๆ" หรือ "ไม่มีอะไร"</li>
+                  <li>เขียนยาวเป็นเรียงความจนไม่มีใครอ่าน</li>
+                  <li>ขอโทษงานตัวเองก่อนเลย เช่น "งานไม่สวย ขอโทษนะ"</li>
+                  <li>โพสต์งานของคนอื่นเป็นของตัวเอง</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="story-feedback">
+          <summary><span class="acc-title">คอมเมนต์งานเพื่อนแบบสร้างสรรค์</span><span class="acc-hint">ชม → แนะ → ให้กำลังใจ</span></summary>
+          <div class="acc-body">
+            <p>การให้ความเห็นที่ดีช่วยให้ทั้งเพื่อนและเราเก่งขึ้น ลองใช้สูตร <b>ชม → แนะ → ให้กำลังใจ</b></p>
+            <ol class="steps">
+              <li><b>ชมให้ชัด</b> บอกว่าชอบอะไร เช่น "ชอบการใช้สีคู่ตรงข้ามตรงไฟร้าน เด่นมาก"</li>
+              <li><b>แนะอย่างสุภาพ</b> บอกสิ่งที่ปรับได้พร้อมเหตุผล เช่น "ถ้าลดรายละเอียดมุมซ้ายลงหน่อย ร้านน่าจะเด่นขึ้นอีก"</li>
+              <li><b>ให้กำลังใจ</b> เช่น "รอดูงานต่อไปนะ"</li>
+            </ol>
+            <p class="tip">💡 วิจารณ์ที่ "งาน" ไม่ใช่ที่ "ตัวคน" และไม่ใช้คำหยาบหรือคำที่ทำให้อีกฝ่ายเสียใจ</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="cta-box">
+        <div>
+          <h3>พร้อมเล่าผลงานแล้วใช่ไหม?</h3>
+          <p>ลองโพสต์ผลงานชิ้นแรก แล้วใช้แม่แบบด้านบนช่วยเขียน</p>
+        </div>
+        <a href="post-create.html" class="btn btn-primary">+ โพสต์ผลงาน</a>
+      </div>
+    </section>
+    </div>
+  </div>
+
+  <button type="button" class="icon-btn back-top" id="backTop" aria-label="กลับขึ้นด้านบน">↑</button>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/guide.js"></script>
+</body>
+</html>

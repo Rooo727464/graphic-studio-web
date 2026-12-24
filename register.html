@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมัครสมาชิก | Graphic Studio</title>
+  <meta name="description" content="สมัครสมาชิก Graphic Studio ด้วยชื่อบัญชีหรือนามปากกา ไม่ต้องใช้อีเมล">
+  <meta name="theme-color" content="#6c4cf1">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- ใช้โหมดสว่าง/มืดที่เคยเลือกไว้ทันที (กันหน้ากระพริบ) -->
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('gs-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- หน้าโหลด -->
+<div class="loader" id="loader"><div class="loader-inner"><div class="loader-logo">G</div><div class="loader-dots"><span></span><span></span><span></span></div><p class="loader-text">กำลังโหลด Graphic Studio...</p></div></div>
+
+<main class="container auth-wrap">
+  <div class="card auth-box fade-up">
+    <span class="logo-mark logo-mark-lg">G</span>
+    <h1 class="center">สมัครสมาชิก</h1>
+    <p class="muted center">ใช้ชื่อบัญชีหรือนามปากกาก็ได้ ไม่ต้องใช้อีเมล</p>
+
+    <div id="formAlert"></div>
+    <form class="form" id="registerForm" novalidate>
+      <label>ชื่อบัญชี (ใช้ล็อกอิน)
+        <input id="username" maxlength="20" autocomplete="username" autocapitalize="off" spellcheck="false" required placeholder="เช่น mint_art หรือ มิ้นท์วาดเล่น">
+        <span class="hint">3-20 ตัว ใช้ภาษาไทย อังกฤษ ตัวเลข และ _ ได้ (ห้ามเว้นวรรค) ห้ามซ้ำกับคนอื่น</span>
+        <span class="field-msg" id="usernameMsg"></span>
+      </label>
+      <label>รหัสผ่าน
+        <span class="pw-wrap"><input id="password" type="password" minlength="6" autocomplete="new-password" required placeholder="อย่างน้อย 6 ตัวอักษร"></span>
+        <span class="strength"><i id="strengthBar"></i></span>
+        <span class="hint">ใช้ตัวอักษรผสมตัวเลข จะปลอดภัยกว่า</span>
+      </label>
+      <label>ยืนยันรหัสผ่าน
+        <span class="pw-wrap"><input id="password2" type="password" autocomplete="new-password" required placeholder="พิมพ์รหัสผ่านอีกครั้ง"></span>
+        <span class="field-msg" id="password2Msg"></span>
+      </label>
+      <div class="alert alert-info small">💡 จำชื่อบัญชีและรหัสผ่านไว้ให้ดี เพราะเว็บนี้ไม่ได้ใช้อีเมล จึงกู้รหัสผ่านผ่านอีเมลไม่ได้ ถ้าลืมให้ติดต่อแอดมิน</div>
+      <button class="btn btn-primary btn-block" id="submitBtn">สมัครสมาชิก</button>
+    </form>
+    <p class="form-foot">มีบัญชีอยู่แล้ว? <a href="login.html" id="loginLink">เข้าสู่ระบบ</a></p>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

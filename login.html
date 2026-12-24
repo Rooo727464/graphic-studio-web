@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เข้าสู่ระบบ | Graphic Studio</title>
+  <meta name="description" content="เข้าสู่ระบบ Graphic Studio ด้วยชื่อบัญชีและรหัสผ่าน">
+  <meta name="theme-color" content="#6c4cf1">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- ใช้โหมดสว่าง/มืดที่เคยเลือกไว้ทันที (กันหน้ากระพริบ) -->
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('gs-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- หน้าโหลด -->
+<div class="loader" id="loader"><div class="loader-inner"><div class="loader-logo">G</div><div class="loader-dots"><span></span><span></span><span></span></div><p class="loader-text">กำลังโหลด Graphic Studio...</p></div></div>
+
+<main class="container auth-wrap">
+  <div class="card auth-box fade-up">
+    <span class="logo-mark logo-mark-lg">G</span>
+    <h1 class="center">เข้าสู่ระบบ</h1>
+    <p class="muted center">ยินดีต้อนรับกลับมา 👋</p>
+
+    <div id="formAlert"></div>
+    <form class="form" id="loginForm" novalidate>
+      <label>ชื่อบัญชี
+        <input id="username" maxlength="20" autocomplete="username" autocapitalize="off" spellcheck="false" required>
+      </label>
+      <label>รหัสผ่าน
+        <span class="pw-wrap"><input id="password" type="password" autocomplete="current-password" required></span>
+      </label>
+      <button class="btn btn-primary btn-block" id="submitBtn">เข้าสู่ระบบ</button>
+    </form>
+    <p class="form-foot">ยังไม่มีบัญชี? <a href="register.html" id="registerLink">สมัครสมาชิก</a></p>
+    <p class="form-foot small">ลืมรหัสผ่าน? ติดต่อแอดมินผ่าน <a href="about.html#contact">หน้าเกี่ยวกับเรา</a></p>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
